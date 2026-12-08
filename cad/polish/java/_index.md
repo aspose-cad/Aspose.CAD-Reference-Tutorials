@@ -1,27 +1,26 @@
 ---
-date: 2026-08-02
-description: Dowiedz się, jak konwertować CAD do PDF, eksportować CAD do SVG i nie
-  tylko za pomocą Aspose.CAD for Java. Kompleksowe, krok po kroku samouczki dla programistów.
+date: 2026-12-08
+description: Dowiedz się, jak **zapisać CAD jako PDF** przy użyciu Aspose.CAD for
+  Java, a także konwertować CAD wsadowo, eksportować do SVG, STL i innych formatów.
+  Krok po kroku kod oraz wskazówki dotyczące wydajności dla programistów.
 keywords:
-- convert cad to pdf
-- how to export svg
 - save cad as pdf
-- export cad to svg
-- convert dwg to pdf
-lastmod: 2026-08-02
+- batch convert cad pdf
+- how to convert cad pdf
+- convert multiple cad formats
+lastmod: 2026-12-08
 linktitle: Samouczki Aspose.CAD for Java
-og_description: Konwertuj CAD do PDF za pomocą Aspose.CAD for Java szybko i niezawodnie.
-  Ten samouczek pokazuje krok po kroku, jak eksportować DWG, DXF i inne formaty CAD
-  do PDF, SVG i STL, obejmując przetwarzanie wsadowe, licencjonowanie oraz typowe
-  pułapki dla programistów.
-og_image_alt: 'Developer guide: Convert CAD to PDF using Aspose.CAD for Java'
-og_title: Konwertuj CAD do PDF za pomocą Aspose.CAD for Java – Samouczek
+og_description: Dowiedz się, jak zapisać CAD jako PDF przy użyciu Aspose.CAD for Java,
+  konwertować pliki CAD wsadowo oraz eksportować do SVG, STL i innych formatów w kilku
+  linijkach kodu.
+og_image_alt: 'Developer guide: Save CAD as PDF using Aspose.CAD for Java'
+og_title: Jak zapisać CAD jako PDF przy użyciu Aspose.CAD for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
-  description: Learn how to convert CAD to PDF, export CAD to SVG, and more with Aspose.CAD
-    for Java. Comprehensive step‑by‑step tutorials for developers.
-  headline: Convert CAD to PDF with Aspose.CAD for Java – Full Tutorials
+  dateModified: '2026-12-08'
+  description: Learn how to save CAD as PDF with Aspose.CAD for Java, plus batch convert
+    CAD and export to SVG, STL and more.
+  headline: How to save CAD as PDF with Aspose.CAD for Java – Full Tutorials
   type: TechArticle
 - questions:
   - answer: Yes, iterate over a collection of file paths, load each with `Image.load`,
@@ -47,7 +46,7 @@ tags:
 - Java CAD processing
 - PDF conversion
 - SVG export
-title: Konwertuj CAD do PDF za pomocą Aspose.CAD for Java – Pełne samouczki
+title: Jak zapisać CAD jako PDF przy użyciu Aspose.CAD for Java
 url: /pl/java/
 weight: 10
 ---
@@ -56,177 +55,188 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Konwertuj CAD do PDF przy użyciu Aspose.CAD dla Javy – Pełne samouczki
+# Jak zapisać CAD jako PDF przy użyciu Aspose.CAD dla Javy
 
 ## Wprowadzenie
 
-Jeśli potrzebujesz **convert CAD to PDF** szybko i niezawodnie, trafiłeś we właściwe miejsce. W tym przewodniku przeprowadzimy Cię przez szeroką gamę samouczków Aspose.CAD dla Javy — od podstawowej konwersji rysunków po zaawansowane formaty eksportu, takie jak SVG i STL. Niezależnie od tego, czy budujesz usługę przetwarzania wsadowego, czy dodajesz obsługę CAD do aplikacji webowej, te przykłady krok po kroku pomogą Ci uzyskać szybkie wyniki o wysokiej wierności.
+Jeśli potrzebujesz **zapisania CAD jako PDF** szybko i niezawodnie, trafiłeś na właściwy samouczek. W tym przewodniku przejdziemy przez pełny zestaw przykładów Aspose.CAD dla Javy — od najprostszej konwersji pojedynczego pliku po przetwarzanie wsadowe tysięcy rysunków, oraz od eksportu SVG i STL po zaawansowane zarządzanie układami. Zobaczysz, dlaczego biblioteka może zastąpić kosztowne narzędzia CAD na komputerze, jak osiągnąć konwersję w ułamku sekundy dla typowych rysunków 2‑D oraz co zrobić, aby utrzymać niskie zużycie pamięci przy dużych plikach.
 
 ## Szybkie odpowiedzi
-- **Czy Aspose.CAD może konwertować DWG do PDF?** Tak, po prostu załaduj plik DWG i wywołaj `save` z `PdfOptions`.
-- **Czy obsługiwany jest eksport SVG?** Zdecydowanie – użyj `SvgOptions`, aby wyeksportować dowolny rysunek CAD do skalowalnej grafiki wektorowej.
-- **Czy potrzebuję licencji do produkcji?** Licencja komercyjna usuwa ograniczenia wersji próbnej i umożliwia pełną wydajność.
-- **Jakie wersje Javy są kompatybilne?** Aspose.CAD dla Javy działa z Java 8 i nowszymi.
-- **Czy mogę konwertować wsadowo wiele plików?** Tak, iteruj po plikach w katalogu i zastosuj tę samą logikę konwersji.
+- **Czy Aspose.CAD może konwertować DWG na PDF?** Tak — załaduj DWG przy pomocy `Image.load` i wywołaj `save`, podając instancję `PdfOptions`.  
+- **Czy obsługiwany jest eksport SVG?** Oczywiście — utwórz obiekt `SvgOptions` i przekaż go do `image.save`.  
+- **Czy potrzebna jest licencja do produkcji?** Licencja komercyjna usuwa ograniczenia wersji ewaluacyjnej i odblokowuje pełną prędkość przetwarzania wielowątkowego.  
+- **Jakie wersje Javy są kompatybilne?** Aspose.CAD dla Javy działa z Java 8 i nowszymi (w tym Java 17 LTS).  
+- **Czy mogę konwertować wiele plików jednocześnie?** Tak — iteruj po katalogu, ponownie używaj tych samych obiektów opcji i opcjonalnie uruchamiaj konwersje równolegle.
 
-## Co to jest „convert CAD to PDF”?
+## Co oznacza „zapis CAD jako PDF”?
 
-Convert CAD to PDF oznacza przekształcenie natywnego rysunku CAD (DWG, DXF, DWF itp.) w przenośny dokument PDF, zachowując warstwy, grubości linii i jakość wektorową. Ten format jest idealny do udostępniania, drukowania lub archiwizacji treści CAD bez konieczności posiadania oryginalnego oprogramowania projektowego.
+**zapis CAD jako PDF** oznacza konwersję natywnego rysunku CAD (DWG, DXF, DWF, DFX, DWT itp.) do przenośnego dokumentu PDF przy zachowaniu wierności wektorowej, grubości linii, kolorów oraz opcjonalnych warstw. Powstały plik PDF można otworzyć na dowolnym urządzeniu bez potrzeby posiadania oryginalnego oprogramowania CAD.
 
-## Dlaczego konwertować CAD do PDF przy użyciu Aspose.CAD dla Javy?
+## Dlaczego zapisywać CAD jako PDF przy użyciu Aspose.CAD dla Javy?
 
-Możesz konwertować CAD do PDF przy użyciu Aspose.CAD dla Javy bez instalacji AutoCAD, a biblioteka renderuje style linii, kolory i czcionki z 99,9 % wiernością wizualną. Przetwarza rysunki do 500 stron w mniej niż 30 sekund na standardowym serwerze 8‑rdzeniowym, obsługuje zadania wsadowe dla tysięcy plików i działa na systemach Windows, Linux i macOS.
+Możesz **zapisać CAD jako PDF** bez instalacji AutoCADa ani żadnego innego zewnętrznego podglądarki. Aspose.CAD renderuje style linii, czcionki i wzory kreskowania z 99,9 % wiernością wizualną, przetwarza rysunki do 500 stron w mniej niż 30 sekund na serwerze 8‑rdzeniowym i obsługuje zadania wsadowe dla tysięcy plików. Biblioteka działa na Windows, Linux i macOS oraz współpracuje z Java 8+, co czyni ją idealną dla usług w chmurze, mikrousług i back‑endów on‑premises.
 
 ## Wymagania wstępne
 - Java Development Kit (JDK) 8 lub nowszy.  
-- System budowania Maven lub Gradle (lub bezpośrednie dołączenie JAR).  
-- Biblioteka Aspose.CAD dla Javy (pobierz ze strony Aspose lub dodaj przez Maven Central).  
-- Ważny plik licencji Aspose.CAD do użytku produkcyjnego (opcjonalny w wersji ewaluacyjnej).
+- Maven, Gradle lub bezpośrednie dołączenie pliku JAR.  
+- Biblioteka Aspose.CAD dla Javy (dostępna w Maven Central lub na stronie pobierania Aspose).  
+- Ważny plik licencji Aspose.CAD do produkcji (opcjonalny w wersji ewaluacyjnej).
 
-## Główne tematy samouczków
+## Główne tematy samouczka
 
 ### Konwersja rysunków CAD
 [CAD Drawing Conversion](./cad-drawing-conversion/)
 
-Dowiedz się, jak **convert CAD drawings** (DWG, DXF, DWF, DFX, DWT) do PDF, SVG lub innych formatów. Omówimy ładowanie rysunku, wybór formatu wyjściowego oraz precyzyjne dostosowanie opcji, takich jak rozmiar strony i ustawienia rasteryzacji.
+Dowiedz się, jak **konwertować rysunki CAD** (DWG, DXF, DWF, DFX, DWT) do PDF, SVG lub innych formatów. Omówimy ładowanie rysunku, wybór formatu wyjściowego oraz dopasowywanie opcji, takich jak rozmiar strony i ustawienia rasteryzacji.
 
-### Tekst i adnotacje CAD
+### Tekst i adnotacje w CAD
 [CAD Text and Annotation](./cad-text-and-annotation/)
 
-Dodawaj lub zamieniaj czcionki, modyfikuj jednostki tekstowe i wstawiaj adnotacje bezpośrednio w plikach DWG. Jest to przydatne, gdy potrzebujesz lokalizować rysunki lub osadzać dodatkowe informacje.
+Dodawaj lub zamieniaj czcionki, modyfikuj encje tekstowe i wstawiaj adnotacje bezpośrednio w plikach DWG. Przydatne, gdy trzeba lokalizować rysunki lub osadzać dodatkowe informacje.
 
 ### Opcje eksportu CAD do PDF i SVG
 [CAD to PDF and SVG Export Options](./cad-to-pdf-and-svg-export-options/)
 
-Instrukcje krok po kroku dotyczące eksportu plików CAD do PDF **i** SVG. Eksport SVG umożliwia tworzenie gotowych do użycia w sieci, skalowalnych grafik zachowujących jakość wektorową.
+Instrukcje krok po kroku dotyczące eksportu plików CAD do PDF **i** SVG. Eksport SVG umożliwia uzyskanie grafiki gotowej do sieci, zachowującej jakość wektorową.
 
 ### Manipulacja plikami CAD
 [CAD File Manipulation](./cad-file-manipulation/)
 
-Techniki konwersji DWFX do PDF, dostęp do flag DWG, wyświetlanie dostępnych układów oraz automatyczne dostosowywanie rozmiarów obrazów w oparciu o wymiary rysunku.
+Techniki konwersji DWFX do PDF, dostęp do flag DWG, listowanie dostępnych układów oraz automatyczne dopasowywanie rozmiarów obrazu na podstawie wymiarów rysunku.
 
 ### Zaawansowane funkcje CAD
 [Advanced CAD Features](./advanced-cad-features/)
 
-Włącz śledzenie, pracuj z formatem IGES, obsługa siatek master, dostosuj eksport pióra, odczytuj pliki DWT i wiele więcej — idealne dla zaawansowanych użytkowników budujących skomplikowane potoki CAD.
+Włączanie śledzenia, praca z formatem IGES, wsparcie dla siatek, dostosowywanie eksportu piór, odczyt plików DWT i wiele więcej — idealne dla zaawansowanych użytkowników budujących skomplikowane potoki CAD.
 
 ### Licencjonowanie i konfiguracja
 [Licensing and Configuration](./licensing-and-configuration/)
 
-Skonfiguruj licencjonowanie rozliczane, ustaw pliki licencji w swoim projekcie Java i zrozum, jak licencjonowanie wpływa na wydajność i współbieżność.
+Konfiguracja licencjonowania metrowego, ustawianie plików licencji w projekcie Java oraz zrozumienie, jak licencjonowanie wpływa na wydajność i współbieżność.
 
 ### Operacje na plikach DWG
 [DWG File Operations](./dwg-file-operations/)
 
-Importuj obrazy rastrowe, wyświetlaj nazwy układów, włącz obsługę siatek, nadpisuj strony kodowe i konwertuj pliki DWG na obrazy rastrowe (PNG, JPEG, BMP).
+Importowanie obrazów rastrowych, listowanie nazw układów, włączanie obsługi siatek, nadpisywanie stron kodowych oraz konwersja plików DWG do obrazów rastrowych (PNG, JPEG, BMP).
 
 ### Metadane i renderowanie CAD
 [CAD Meta Data and Rendering](./cad-meta-data-and-rendering/)
 
-Odczytuj metadane XREF, renderuj dokumenty DWG do obrazów i wyodrębniaj przydatne informacje do dalszego przetwarzania.
+Odczyt metadanych XREF, renderowanie dokumentów DWG do obrazów oraz wyodrębnianie przydatnych informacji do dalszego przetwarzania.
 
-### Tekst i formatowanie CAD
+### Tekst i formatowanie w CAD
 [CAD Text and Formatting](./cad-text-and-formatting/)
 
-Wyszukuj tekst, obsługuj ukryte linie, pracuj z jednostkami MLeader i manipuluj atrybutami MText, aby uzyskać czyste, przeszukiwalne pliki PDF.
+Wyszukiwanie tekstu, obsługa ukrytych linii, praca z encjami MLeader oraz manipulacja atrybutami MText w celu uzyskania czystych, przeszukiwalnych PDF‑ów.
 
 ### Dodatkowe funkcje
 [Additional Features](./additional-features/)
 
-Dodawaj własne właściwości, rozkładaj złożone jednostki CAD, włącz śledzenie i eksportuj pliki DXF bezproblemowo. Podnieś swoją pracę z CAD bez wysiłku.
+Dodawanie własnych właściwości, rozkładanie złożonych encji CAD, włączanie śledzenia i bezproblemowy eksport plików DXF. Podnieś swoją pracę z CAD bez wysiłku.
 
 ### Opcje eksportu CAD
 [CAD Export Options](./cad-export-options/)
 
-Eksportuj obrazy AutoCAD, konkretne układy, pliki IFC, STL do PDF, BMP, PNG przy użyciu Aspose.CAD dla Javy. Uprość swój przepływ pracy dzięki naszym samouczkom krok po kroku.
+Eksport obrazów AutoCAD, konkretnych układów, IFC, plików STL do PDF, BMP, PNG przy użyciu Aspose.CAD dla Javy. Uprość swój przepływ pracy dzięki naszym samouczkom krok po kroku.
 
 ### Opcje eksportu DGN
 [DGN Export Options](./dgn-export-options/)
 
-Eksportuj pliki DGN jako część pakietów DWG lub twórz obrazy rastrowe bezpośrednio ze źródeł DGN.
+Eksport plików DGN jako część pakietów DWG lub tworzenie obrazów rastrowych bezpośrednio ze źródeł DGN.
 
 ### Inne operacje CAD
 [Other CAD Operations](./other-cad-operations/)
 
-Obsługuj elementy DGN, dodawaj znaki wodne i wykonuj różne operacje, które zwiększają atrakcyjność wizualną i bezpieczeństwo Twoich wyników.
+Obsługa elementów DGN, dodawanie znaków wodnych oraz wykonywanie różnorodnych operacji, które zwiększają atrakcyjność wizualną i bezpieczeństwo Twoich wyników.
 
 ## Jak wyeksportować CAD do SVG
 
-`Image` jest podstawową klasą Aspose.CAD używaną do ładowania i manipulacji plikami CAD. `SvgOptions` to klasa definiująca parametry eksportu SVG, takie jak rozmiar strony i renderowanie tekstu. Eksportowanie CAD do SVG jest proste przy użyciu Aspose.CAD. Załaduj plik źródłowy, utwórz instancję `SvgOptions` i wywołaj `save`. **Bezpośrednia odpowiedź:** Użyj `Image.load("file.dwg")`, skonfiguruj `SvgOptions` (np. ustaw rozmiar strony, włącz tekst jako ścieżki), a następnie wywołaj `image.save("output.svg", svgOptions)`. To tworzy w pełni wektorowy SVG, który może być wyświetlany w dowolnej nowoczesnej przeglądarce bez utraty jakości.
+Załaduj plik CAD i wywołaj `save` z instancją `SvgOptions` — to pełny eksport SVG w dwóch linijkach. Używając `Image.load("file.dwg")`, konfigurując `SvgOptions` (np. ustawiając rozmiar strony i włączając tekst‑jako‑ścieżki) oraz wywołując `image.save("output.svg", svgOptions)` otrzymasz w pełni wektorowy SVG, który wyświetla się idealnie w każdej nowoczesnej przeglądarce.
 
-`SvgOptions` konfiguruje ustawienia eksportu SVG, takie jak rozmiar strony, tryb renderowania tekstu oraz czy osadzać czcionki.
+`Image` jest podstawową klasą Aspose.CAD, która ładuje i manipuluje plikami CAD. **Definicja:** Klasa `Image` reprezentuje pojedynczy dokument CAD w pamięci i udostępnia metody renderowania oraz konwersji. `SvgOptions` konfiguruje ustawienia eksportu SVG, takie jak rozmiar strony, tryb renderowania tekstu oraz opcja osadzania czcionek.
 
 ## Jak wyeksportować CAD do STL
 
-`Image` jest podstawową klasą Aspose.CAD używaną do ładowania i manipulacji plikami CAD. `StlOptions` to klasa określająca format wyjściowy STL oraz tryb binarny/ASCII. Dla przepływów pracy druku 3D możesz eksportować modele CAD do STL. **Bezpośrednia odpowiedź:** Załaduj plik CAD za pomocą `Image.load`, utwórz obiekt `StlOptions` (wybierz tryb binarny lub ASCII poprzez `setBinaryMode(true/false)`), a następnie wywołaj `image.save("model.stl", stlOptions)`. Powstały plik STL zawiera topologię siatki wymaganą przez większość slicerów.
+Eksport do STL pozwala wprowadzić geometrię CAD do drukarek 3‑D. Bezpośrednia odpowiedź: załaduj plik CAD przy pomocy `Image.load`, utwórz obiekt `StlOptions` (wybierz tryb binarny lub ASCII za pomocą `setBinaryMode(true/false)`), a następnie wywołaj `image.save("model.stl", stlOptions)`. Powstały plik STL zawiera topologię siatki wymaganą przez większość slicerów.
 
-`StlOptions` definiuje format wyjściowy STL, umożliwiając wybór trybu binarnego dla mniejszych plików lub ASCII dla czytelnego dla człowieka wyjścia.
+`StlOptions` definiuje format wyjściowy STL, umożliwiając wybór binarnego dla mniejszych plików lub ASCII dla czytelnego dla człowieka wyjścia oraz ustawienie skalowania jednostek. **Definicja:** `StlOptions` jest klasą konfiguracyjną, która kontroluje, czy generowany plik STL jest binarny (kompaktowy) czy ASCII (czytelny) i może ustawiać skalowanie jednostek.
 
-## Jak przekonwertować DWFX do PDF
+## Jak przekonwertować DWFX na PDF
 
-`Image` jest podstawową klasą Aspose.CAD używaną do ładowania i manipulacji plikami CAD. `PdfOptions` to klasa kontrolująca wersję PDF, zgodność i ustawienia kompresji. Pliki DWFX, często generowane przez Autodesk Design Review, można przekonwertować do PDF używając tego samego przepływu pracy `PdfOptions`, co inne formaty CAD. **Bezpośrednia odpowiedź:** Załaduj plik DWFX za pomocą `Image.load("file.dwfx")`, utwórz instancję `PdfOptions` (ustaw poziom zgodności w razie potrzeby) i zapisz poprzez `image.save("output.pdf", pdfOptions)`. Konwersja zachowuje dane wektorowe i warstwy.
+Możesz przekonwertować plik DWFX na PDF przy użyciu tego samego dwustopniowego wzorca, co dla DWG. Bezpośrednia odpowiedź: `Image.load("file.dwfx")`, utwórz instancję `PdfOptions` (w razie potrzeby ustaw poziom zgodności), a następnie `image.save("output.pdf", pdfOptions)`. Konwersja zachowuje dane wektorowe i warstwy, tworząc wierny archiwalny PDF.
 
-`PdfOptions` pozwala określić wersję PDF, zgodność (PDF/A, PDF/X) oraz ustawienia kompresji.
+`PdfOptions` pozwala określić wersję PDF, zgodność (PDF/A, PDF/X) oraz ustawienia kompresji. **Definicja:** `PdfOptions` to klasa opcji, która kontroluje cechy wyjściowe PDF, takie jak wersja, zgodność PDF/A, kompresja obrazów i opcja osadzania czcionek.
 
 ## Jak renderować DWG do obrazu
 
-`Image` jest podstawową klasą Aspose.CAD używaną do ładowania i manipulacji plikami CAD. `RasterizationOptions` to klasa definiująca parametry wyjścia rastrowego, takie jak DPI i kolor tła. Renderowanie DWG do obrazu rastrowego (PNG, JPEG, BMP) polega na utworzeniu obiektu `RasterizationOptions`, ustawieniu żądanej rozdzielczości i zapisaniu wyniku. **Bezpośrednia odpowiedź:** Użyj `Image.load("file.dwg")`, skonfiguruj `RasterizationOptions` (np. `setResolution(300)` dla wysokiej jakości wyjścia), a następnie wywołaj `image.save("preview.png", rasterOptions)`. To idealne rozwiązanie do generowania podglądów lub osadzania rysunków w raportach.
+Renderowanie DWG do obrazu rastrowego (PNG, JPEG, BMP) jest przydatne do podglądów. Bezpośrednia odpowiedź: `Image.load("file.dwg")`, skonfiguruj `RasterizationOptions` (np. `setResolution(300)` dla wysokiej jakości), a następnie `image.save("preview.png", rasterOptions)`. Tworzy to pikselowy podgląd idealny do raportów lub miniatur w sieci. Powstały PNG zachowuje oryginalne grubości linii i kolory, co czyni go idealnym do dokumentacji lub podglądów UI.
 
-`RasterizationOptions` kontroluje DPI, kolor tła oraz antyaliasing dla eksportów rastrowych.
+`RasterizationOptions` steruje DPI, kolorem tła, antyaliasingiem i innymi ustawieniami specyficznymi dla rasteryzacji. **Definicja:** `RasterizationOptions` to klasa definiująca, w jaki sposób wektorowe dane CAD są rasteryzowane do formatów bitmapowych, w tym rozdzielczość i obsługę kolorów.
 
 ## Jak wyeksportować układ CAD do PDF
 
-`PdfOptions` jest klasą kontrolującą wersję PDF, zgodność i ustawienia kompresji. Jeśli potrzebujesz **export CAD layout PDF** dla konkretnego układu w rysunku, ustaw właściwość `LayoutName` w `PdfOptions` przed zapisem. **Bezpośrednia odpowiedź:** Po załadowaniu rysunku, przypisz `pdfOptions.setLayoutName("Layout1")` (zastąp własną nazwą układu), a następnie wywołaj `image.save("layout.pdf", pdfOptions)`. Tylko wybrany układ zostanie wyrenderowany, co utrzymuje mały rozmiar pliku.
+Jeśli potrzebujesz tylko konkretnego układu, ustaw właściwość `LayoutName` w `PdfOptions` przed zapisem. Bezpośrednia odpowiedź: po załadowaniu rysunku, wywołaj `pdfOptions.setLayoutName("Layout1")` (zastąp własną nazwą układu), a następnie `image.save("layout.pdf", pdfOptions)`. Renderowany jest wyłącznie wybrany układ, co utrzymuje mały rozmiar pliku.
 
-`PdfOptions` obsługuje także rozmiar strony, marginesy oraz zgodność PDF/A w celach archiwizacji.
+`PdfOptions` obsługuje także rozmiar strony, marginesy i zgodność PDF/A dla celów archiwizacji. **Definicja:** Klasa `PdfOptions` zawiera metodę `setLayoutName`, która ogranicza renderowanie do jednego układu w pliku CAD zawierającym wiele układów.
 
-## Jak przekonwertować DWG do PDF w Javie (dwg to pdf java)
+## Jak przekonwertować DWG na PDF w Javie (dwg to pdf java)
 
-`PdfOptions` jest klasą kontrolującą wersję PDF, zgodność i ustawienia kompresji. Proces konwersji jest identyczny jak w przypadku innych formatów: załaduj DWG za pomocą `Image.load("file.dwg")`, skonfiguruj `PdfOptions` i wywołaj `save`. **Bezpośrednia odpowiedź:** `Image dwg = Image.load("drawing.dwg"); PdfOptions opts = new PdfOptions(); dwg.save("drawing.pdf", opts);` Ten dwustopniowy wzorzec działa dla każdej wersji DWG obsługiwanej przez Aspose.CAD.
+Konwersja DWG na PDF follows the same pattern as other formats. Direct answer:  
 
-`PdfOptions` zapewnia, że grubości linii, warstwy i tekst są wiernie odtworzone w wyjściowym pliku PDF.
+```java
+Image dwg = Image.load("drawing.dwg");
+PdfOptions opts = new PdfOptions();
+dwg.save("drawing.pdf", opts);
+```  
+
+Ten dwuliniowy fragment kodu działa dla każdej wersji DWG obsługiwanej przez Aspose.CAD, zachowując grubości linii, warstwy i tekst. Możesz także dostosować `PdfOptions`, aby ustawić rozmiar strony, zgodność PDF/A i kompresję. Ponowne użycie tego samego obiektu `PdfOptions` w wielu konwersjach poprawia wydajność i zmniejsza zużycie pamięci.
+
+`PdfOptions` zapewnia, że grubości linii, warstwy i tekst są wiernie odtworzone w wyjściowym PDF. **Definicja:** `PdfOptions` określa wersję PDF, poziom zgodności, kompresję oraz wybór układu podczas operacji zapisu.
 
 ## Typowe problemy i rozwiązania
-- **Brakujące czcionki:** Użyj `FontSettings`, aby zastąpić niedostępne czcionki alternatywami systemowymi.  
+- **Brakujące czcionki:** Użyj `FontSettings`, aby podstawić niedostępne czcionki alternatywami systemowymi.  
 - **Duże pliki powodujące obciążenie pamięci:** Włącz tryb strumieniowy i zwiększ rozmiar sterty Javy (`-Xmx2g` lub większy).  
 - **Nieprawidłowe renderowanie układu:** Jawnie ustaw nazwę układu w `ImageOptions` przed zapisem.  
-- **Licencja nie została zastosowana:** Zweryfikuj ścieżkę pliku licencji i wywołaj `License.setLicense` przed jakąkolwiek konwersją.
+- **Licencja nie zastosowana:** Zweryfikuj ścieżkę do pliku licencji i wywołaj `License.setLicense` przed jakąkolwiek konwersją.
 
-## Często zadawane pytania
+## Najczęściej zadawane pytania
 
-**Q: Czy mogę konwertować wiele plików CAD do PDF w jednym uruchomieniu?**  
-A: Tak, iteruj po kolekcji ścieżek do plików, załaduj każdy za pomocą `Image.load` i zapisz używając tej samej instancji `PdfOptions`.
+**P: Czy mogę konwertować wiele plików CAD do PDF w jednym uruchomieniu?**  
+O: Tak, iteruj po kolekcji ścieżek do plików, ładuj każdy za pomocą `Image.load` i zapisuj, używając tego samego obiektu `PdfOptions`.
 
-**Q: Czy Aspose.CAD zachowuje warstwy przy konwersji do PDF?**  
-A: Warstwy są spłaszczane w PDF, ale możesz zachować informacje o warstwach, eksportując do PDF/A‑2b, który utrzymuje dane wektorowe nienaruszone.
+**P: Czy Aspose.CAD zachowuje warstwy przy konwersji do PDF?**  
+O: Warstwy są spłaszczane w PDF, ale możesz zachować informacje o warstwach, eksportując do PDF/A‑2b, który utrzymuje dane wektorowe.
 
-**Q: Czy możliwe jest konwertowanie pliku CAD jednocześnie do PDF i SVG w jednej operacji?**  
-A: Chociaż pojedyncze wywołanie nie może wygenerować dwóch formatów, możesz ponownie użyć załadowanego obiektu `Image` i wywołać `save` dwa razy z różnymi opcjami.
+**P: Czy istnieje możliwość konwersji pliku CAD jednocześnie do PDF i SVG?**  
+O: Jedno wywołanie nie może wygenerować dwóch formatów, ale możesz ponownie użyć załadowanego obiektu `Image` i wywołać `save` dwa razy z różnymi opcjami.
 
-**Q: Jak obsłużyć pliki DWG chronione hasłem?**  
-A: Podaj hasło podczas ładowania pliku: `Image.load("file.dwg", new LoadOptions { Password = "secret" })`. `LoadOptions` to klasa umożliwiająca określenie parametrów ładowania, takich jak hasła.
+**P: Jak obsłużyć pliki DWG chronione hasłem?**  
+O: Podaj hasło przy ładowaniu pliku: `Image.load("file.dwg", new LoadOptions { Password = "secret" })`. `LoadOptions` to klasa umożliwiająca określenie parametrów ładowania, takich jak hasła.
 
-**Q: Jaki jest najlepszy sposób na zwiększenie szybkości konwersji dużych partii?**  
-A: Użyj puli wątków do równoległego przetwarzania plików i ponownie wykorzystuj obiekty `PdfOptions`/`SvgOptions`, aby uniknąć wielokrotnego przydzielania.
+**P: Jaki jest najlepszy sposób na przyspieszenie konwersji dużych partii?**  
+O: Użyj puli wątków do równoległego przetwarzania plików i ponownie używaj obiektów `PdfOptions`/`SvgOptions`, aby uniknąć wielokrotnej alokacji.
 
-## Podsumowanie
+## Zakończenie
 
-Masz teraz kompletny zestaw narzędzi do **convert CAD to PDF** i powiązanych scenariuszy eksportu przy użyciu Aspose.CAD dla Javy. Od prostych konwersji pojedynczych plików po potoki wsadowe, od SVG do wyświetlania w sieci po STL do druku 3D, biblioteka zapewnia wyniki o wysokiej wierności bez zewnętrznych zależności. Przeglądaj powiązane samouczki poniżej, aby zagłębić się w poszczególne obszary, i eksperymentuj z opcjami, aby precyzyjnie dostroić wydajność i jakość wyjścia dla swoich konkretnych projektów.
+Masz teraz kompletny zestaw narzędzi do **zapisu CAD jako PDF** oraz powiązanych scenariuszy eksportu przy użyciu Aspose.CAD dla Javy. Od prostych konwersji jednoplikowych po wysokowydajne potoki wsadowe, od SVG dla wyświetlania w sieci po STL dla druku 3‑D, biblioteka dostarcza wyniki o wysokiej wierności bez zewnętrznych zależności. Przeglądaj powiązane samouczki poniżej, aby zgłębić każdy obszar, eksperymentuj z opcjami w celu optymalizacji wydajności i integruj kod w własnych usługach.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-08-02  
-**Testowano z:** Aspose.CAD for Java 24.11 (latest at time of writing)  
+**Ostatnia aktualizacja:** 2026-12-08  
+**Testowane z:** Aspose.CAD dla Javy 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## Powiązane samouczki
 
-- [Eksportuj CAD do SVG przy użyciu Aspose.CAD dla Javy](/cad/java/cad-to-pdf-and-svg-export-options/export-to-svg/)
-- [Zapisz CAD jako PNG – Konwertuj rysunek CAD do formatu obrazu rastrowego przy użyciu Aspose.CAD dla Javy](/cad/java/cad-drawing-conversion/convert-cad-drawing-to-raster-image/)
-- [Konwertuj obraz do DXF – Eksportuj obrazy do formatu DXF przy użyciu Aspose.CAD dla Javy](/cad/java/additional-features/export-images-to-dxf/)
+- [Export CAD to SVG Using Aspose.CAD for Java](/cad/java/cad-to-pdf-and-svg-export-options/export-to-svg/)
+- [Save CAD as PNG – Convert CAD Drawing to Raster Image Format Using Aspose.CAD for Java](/cad/java/cad-drawing-conversion/convert-cad-drawing-to-raster-image/)
+- [Convert Image to DXF - Export Images to DXF Format Using Aspose.CAD for Java](/cad/java/additional-features/export-images-to-dxf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

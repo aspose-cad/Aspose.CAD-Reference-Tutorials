@@ -1,27 +1,26 @@
 ---
-date: 2026-08-02
-description: Aspose.CAD for Java ile CAD'yi PDF'ye dönüştürmeyi, CAD'yi SVG'ye dışa
-  aktarmayı ve daha fazlasını öğrenin. Geliştiriciler için kapsamlı adım adım öğreticiler.
+date: 2026-12-08
+description: Aspose.CAD for Java ile **CAD'yi PDF olarak kaydetmeyi** öğrenin, ayrıca
+  batch convert CAD, export to SVG, STL ve daha fazlası. Geliştiriciler için adım
+  adım kod ve performans ipuçları.
 keywords:
-- convert cad to pdf
-- how to export svg
 - save cad as pdf
-- export cad to svg
-- convert dwg to pdf
-lastmod: 2026-08-02
-linktitle: Aspose.CAD for Java Öğreticileri
-og_description: Aspose.CAD for Java ile CAD'yi PDF'ye hızlı ve güvenilir bir şekilde
-  dönüştürün. Bu öğretici, DWG, DXF ve diğer CAD formatlarını PDF, SVG ve STL'ye dışa
-  aktarmanın adım adım nasıl yapılacağını gösterir; toplu işleme, lisanslama ve geliştiriciler
-  için yaygın hataları kapsar.
-og_image_alt: 'Developer guide: Convert CAD to PDF using Aspose.CAD for Java'
-og_title: Aspose.CAD for Java ile CAD'yi PDF'ye Dönüştürme Öğreticisi
+- batch convert cad pdf
+- how to convert cad pdf
+- convert multiple cad formats
+lastmod: 2026-12-08
+linktitle: Aspose.CAD for Java Eğitimleri
+og_description: Aspose.CAD for Java ile CAD'yi PDF olarak kaydetmeyi, CAD dosyalarını
+  batch convert etmeyi ve birkaç satır kodla SVG, STL ve diğer formatlara export etmeyi
+  öğrenin.
+og_image_alt: 'Developer guide: Save CAD as PDF using Aspose.CAD for Java'
+og_title: Aspose.CAD for Java ile CAD'yi PDF olarak kaydetme
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
-  description: Learn how to convert CAD to PDF, export CAD to SVG, and more with Aspose.CAD
-    for Java. Comprehensive step‑by‑step tutorials for developers.
-  headline: Convert CAD to PDF with Aspose.CAD for Java – Full Tutorials
+  dateModified: '2026-12-08'
+  description: Learn how to save CAD as PDF with Aspose.CAD for Java, plus batch convert
+    CAD and export to SVG, STL and more.
+  headline: How to save CAD as PDF with Aspose.CAD for Java – Full Tutorials
   type: TechArticle
 - questions:
   - answer: Yes, iterate over a collection of file paths, load each with `Image.load`,
@@ -47,7 +46,7 @@ tags:
 - Java CAD processing
 - PDF conversion
 - SVG export
-title: Aspose.CAD for Java ile CAD'yi PDF'ye Dönüştür – Tam Öğreticiler
+title: Aspose.CAD for Java ile CAD'yi PDF olarak kaydetme
 url: /tr/java/
 weight: 10
 ---
@@ -56,177 +55,188 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# CAD'i PDF'ye Dönüştürme Aspose.CAD for Java – Tam Öğreticiler
+# Aspose.CAD for Java ile CAD'i PDF Olarak Kaydetme
 
 ## Giriş
 
-CAD'i PDF'ye **convert CAD to PDF** hızlı ve güvenilir bir şekilde dönüştürmeniz gerekiyorsa, doğru yerdesiniz. Bu rehberde Aspose.CAD for Java öğreticilerinin geniş bir yelpazesini ele alacağız—temel çizim dönüşümünden SVG ve STL gibi gelişmiş dışa aktarma formatlarına kadar. İster toplu‑işleme hizmeti oluşturuyor olun, ister bir web uygulamasına CAD desteği ekliyor olun, bu adım‑adım örnekler hızlı ve yüksek doğrulukta sonuç almanıza yardımcı olacaktır.
+Eğer **CAD'i PDF olarak kaydetmek** istiyorsanız ve hızlı, güvenilir bir çözüm arıyorsanız doğru öğreticiye geldiniz. Bu rehberde Aspose.CAD for Java örneklerinin tam bir setini inceleyeceğiz — en temel tek dosya dönüşümünden binlerce çizimin toplu işlenmesine, SVG ve STL dışa aktarmalarından gelişmiş yerleşim yönetimine kadar. Kütüphanenin pahalı masaüstü CAD araçlarının yerini nasıl alabileceğini, tipik 2‑D çizimler için saniyenin altında dönüşüm nasıl elde edileceğini ve büyük dosyalarda bellek kullanımının nasıl düşük tutulacağını göreceksiniz.
 
-## Hızlı Yanıtlar
-- **Can Aspose.CAD convert DWG to PDF?** Evet, DWG dosyasını yükleyin ve `PdfOptions` ile `save` metodunu çağırın.  
-- **Is SVG export supported?** Kesinlikle – herhangi bir CAD çizimini ölçeklenebilir vektör grafiklerine dışa aktarmak için `SvgOptions` kullanın.  
-- **Do I need a license for production?** Üretim için ticari bir lisans, değerlendirme sınırlamalarını kaldırır ve tam performans sağlar.  
-- **Which Java versions are compatible?** Aspose.CAD for Java, Java 8 ve üzeri sürümlerle uyumludur.  
-- **Can I batch‑convert multiple files?** Evet, bir dizindeki dosyalar üzerinde döngü yaparak aynı dönüşüm mantığını uygulayabilirsiniz.  
+## Hızlı cevaplar
+- **Aspose.CAD DWG'yi PDF'ye dönüştürebilir mi?** Evet — DWG'yi `Image.load` ile yükleyin ve bir `PdfOptions` örneği kullanarak `save` çağırın.  
+- **SVG dışa aktarma destekleniyor mu?** Kesinlikle — bir `SvgOptions` nesnesi oluşturun ve `image.save` metoduna geçirin.  
+- **Üretim için lisansa ihtiyacım var mı?** Ticari lisans, değerlendirme sınırlamalarını kaldırır ve tam‑hızlı çok‑iş parçacıklı işleme olanak tanır.  
+- **Hangi Java sürümleri uyumlu?** Aspose.CAD for Java, Java 8 ve üzeri (Java 17 LTS dahil) ile çalışır.  
+- **Birden fazla dosyayı toplu olarak dönüştürebilir miyim?** Evet — bir dizin üzerinde döngü kurun, aynı seçenek nesnelerini yeniden kullanın ve isteğe bağlı olarak dönüşümleri paralel çalıştırın.
 
-## “convert CAD to PDF” Nedir?
+## “CAD'i PDF Olarak Kaydet” nedir?
 
-CAD'i PDF'ye dönüştürmek, yerel bir CAD çizimini (DWG, DXF, DWF vb.) katmanları, çizgi kalınlıklarını ve vektör kalitesini koruyarak taşınabilir bir PDF belgesine dönüştürmek anlamına gelir. Bu format, CAD içeriğini orijinal tasarım yazılımına ihtiyaç duymadan paylaşmak, yazdırmak veya arşivlemek için idealdir.
+**CAD'i PDF olarak kaydetmek**, yerel bir CAD çizimini (DWG, DXF, DWF, DFX, DWT vb.) vektör bütünlüğünü, hat kalınlıklarını, renkleri ve isteğe bağlı katmanları koruyarak taşınabilir bir PDF belgesine dönüştürmek anlamına gelir. Ortaya çıkan PDF, orijinal CAD yazılımına ihtiyaç duymadan herhangi bir cihazda açılabilir.
 
-## Neden Aspose.CAD for Java ile CAD'i PDF'ye Dönüştürmeliyiz?
+## Neden Aspose.CAD for Java ile CAD'i PDF Olarak Kaydetmeliyiz?
 
-Aspose.CAD for Java ile AutoCAD kurmadan CAD'i PDF'ye dönüştürebilirsiniz ve kütüphane çizgi stillerini, renkleri ve yazı tiplerini %99,9 görsel doğrulukla işler. Standart 8 çekirdekli bir sunucuda 500 sayfalık çizimleri 30 saniyenin altında işleyebilir, binlerce dosya için toplu işler destekler ve Windows, Linux ve macOS üzerinde çalışır.
+**CAD'i PDF olarak kaydedebilir** ve AutoCAD ya da başka bir üçüncü‑taraf görüntüleyici kurmanıza gerek kalmaz. Aspose.CAD, hat stillerini, yazı tiplerini ve tarama desenlerini %99,9 % görsel doğrulukla işler, 8 çekirdekli bir sunucuda 30 saniyenin altında 500‑sayfalık çizimleri işleyebilir ve binlerce dosya için toplu işler destekler. Kütüphane Windows, Linux ve macOS üzerinde çalışır ve Java 8+ ile uyumludur; bu da onu bulut hizmetleri, mikro‑servisler ve şirket içi arka uçlar için ideal kılar.
 
 ## Önkoşullar
 - Java Development Kit (JDK) 8 veya daha yenisi.  
-- Maven veya Gradle yapı sistemi (veya doğrudan JAR ekleme).  
-- Aspose.CAD for Java kütüphanesi (Aspose web sitesinden indirin veya Maven Central üzerinden ekleyin).  
-- Üretim kullanımı için geçerli bir Aspose.CAD lisans dosyası (değerlendirme için isteğe bağlı).  
+- Maven, Gradle veya doğrudan JAR ekleme.  
+- Aspose.CAD for Java kütüphanesi (Maven Central veya Aspose indirme sayfasından temin edilebilir).  
+- Üretim için geçerli bir Aspose.CAD lisans dosyası (değerlendirme için isteğe bağlı).
 
-## Temel Öğretici Konuları
+## Temel öğretici konuları
 
 ### CAD Çizim Dönüştürme
-[CAD Drawing Conversion](./cad-drawing-conversion/)
+[CAD Çizim Dönüştürme](./cad-drawing-conversion/)
 
-CAD çizimlerini (DWG, DXF, DWF, DFX, DWT) PDF, SVG veya diğer formatlara nasıl **convert CAD drawings** edeceğinizi öğrenin. Bir çizimin yüklenmesi, çıktı formatının seçilmesi ve sayfa boyutu ve rasterleştirme ayarları gibi seçeneklerin ince ayarlanması konularını ele alıyoruz.
+**CAD çizimlerini** (DWG, DXF, DWF, DFX, DWT) PDF, SVG veya diğer formatlara nasıl dönüştüreceğinizi öğrenin. Çizimi yükleme, çıktı formatını seçme ve sayfa boyutu ile rasterleştirme ayarları gibi seçenekleri ince ayar yapma konularını kapsarız.
 
 ### CAD Metin ve Açıklama
-[CAD Text and Annotation](./cad-text-and-annotation/)
+[CAD Metin ve Açıklama](./cad-text-and-annotation/)
 
-Yazı tiplerini ekleyin veya değiştirin, metin varlıklarını düzenleyin ve DWG dosyalarına doğrudan açıklama ekleyin. Çizimleri yerelleştirmeniz veya ek bilgi eklemeniz gerektiğinde bu faydalıdır.
+Yazı tiplerini ekleyin veya değiştirin, metin varlıklarını düzenleyin ve DWG dosyalarına doğrudan açıklama ekleyin. Çizimleri yerelleştirmeniz veya ek bilgi yerleştirmeniz gerektiğinde faydalıdır.
 
 ### CAD'den PDF ve SVG Dışa Aktarma Seçenekleri
-[CAD to PDF and SVG Export Options](./cad-to-pdf-and-svg-export-options/)
+[CAD'den PDF ve SVG Dışa Aktarma Seçenekleri](./cad-to-pdf-and-svg-export-options/)
 
-CAD dosyalarını PDF **ve** SVG'ye dışa aktarmak için adım adım talimatlar. SVG dışa aktarımı, vektör kalitesini koruyan web‑hazır, ölçeklenebilir grafikler sağlar.
+CAD dosyalarını PDF **ve** SVG olarak dışa aktarmak için adım‑adım talimatlar. SVG dışa aktarma, vektör kalitesini koruyan web‑hazır, ölçeklenebilir grafikler sağlar.
 
 ### CAD Dosya Manipülasyonu
-[CAD File Manipulation](./cad-file-manipulation/)
+[CAD Dosya Manipülasyonu](./cad-file-manipulation/)
 
-DWFX'i PDF'ye dönüştürme, DWG bayraklarına erişme, mevcut düzenleri listeleme ve çizim boyutlarına göre görüntü boyutlarını otomatik ayarlama teknikleri.
+DWFX'i PDF'ye dönüştürme, DWG bayraklarına erişme, mevcut yerleşimleri listeleme ve çizim boyutlarına göre görüntü boyutlarını otomatik ayarlama teknikleri.
 
 ### Gelişmiş CAD Özellikleri
-[Advanced CAD Features](./advanced-cad-features/)
+[Gelişmiş CAD Özellikleri](./advanced-cad-features/)
 
-İzlemeyi etkinleştirme, IGES formatı ile çalışma, ana ağ desteği, kalem dışa aktarımını özelleştirme, DWT dosyalarını okuma ve daha fazlası—karmaşık CAD işlem hatları oluşturan ileri düzey kullanıcılar için mükemmeldir.
+İzleme etkinleştirme, IGES formatı ile çalışma, ana ağ desteği, kalem dışa aktarma özelleştirme, DWT dosyalarını okuma ve daha fazlası — karmaşık CAD boru hatları oluşturan ileri düzey kullanıcılar için mükemmeldir.
 
 ### Lisanslama ve Yapılandırma
-[Licensing and Configuration](./licensing-and-configuration/)
+[Lisanslama ve Yapılandırma](./licensing-and-configuration/)
 
-Ölçülen lisanslamayı yapılandırın, Java projenizde lisans dosyalarını ayarlayın ve lisanslamanın performans ve eşzamanlılık üzerindeki etkisini anlayın.
+Ölçülü lisanslamayı yapılandırma, Java projenizde lisans dosyalarını ayarlama ve lisanslamanın performans ve eşzamanlılık üzerindeki etkilerini anlama.
 
 ### DWG Dosya İşlemleri
-[DWG File Operations](./dwg-file-operations/)
+[DWG Dosya İşlemleri](./dwg-file-operations/)
 
-Raster görüntüler içe aktarın, düzen adlarını listeleyin, ağ desteğini etkinleştirin, kod sayfalarını geçersiz kılın ve DWG dosyalarını raster görüntülere (PNG, JPEG, BMP) dönüştürün.
+Raster görüntüler içe aktarma, yerleşim adlarını listeleme, ağ desteğini etkinleştirme, kod sayfalarını geçersiz kılma ve DWG dosyalarını raster görüntülere (PNG, JPEG, BMP) dönüştürme.
 
 ### CAD Meta Verileri ve Renderleme
-[CAD Meta Data and Rendering](./cad-meta-data-and-rendering/)
+[CAD Meta Verileri ve Renderleme](./cad-meta-data-and-rendering/)
 
-XREF meta verilerini okuyun, DWG belgelerini görüntülere renderleyin ve sonraki işlem için faydalı bilgileri çıkarın.
+XREF meta verilerini okuma, DWG belgelerini görüntülere render etme ve sonraki işlem için faydalı bilgiler çıkarma.
 
 ### CAD Metin ve Biçimlendirme
-[CAD Text and Formatting](./cad-text-and-formatting/)
+[CAD Metin ve Biçimlendirme](./cad-text-and-formatting/)
 
-Metin arayın, gizli çizgileri yönetin, MLeader varlıklarıyla çalışın ve temiz, aranabilir PDF'ler üretmek için MText niteliklerini manipüle edin.
+Metin arama, gizli hatları işleme, MLeader varlıklarıyla çalışma ve temiz, aranabilir PDF'ler üretmek için MText özniteliklerini manipüle etme.
 
 ### Ek Özellikler
-[Additional Features](./additional-features/)
+[Ek Özellikler](./additional-features/)
 
-Özel özellikler ekleyin, karmaşık CAD varlıklarını ayırın, izlemeyi etkinleştirin ve DXF dosyalarını sorunsuz dışa aktarın. CAD iş akışınızı zahmetsizce yükseltin.
+Özel özellikler ekleme, karmaşık CAD varlıklarını ayırma, izlemeyi etkinleştirme ve DXF dosyalarını sorunsuz dışa aktarma. CAD iş akışınızı zahmetsizce yükseltin.
 
 ### CAD Dışa Aktarma Seçenekleri
-[CAD Export Options](./cad-export-options/)
+[CAD Dışa Aktarma Seçenekleri](./cad-export-options/)
 
-Aspose.CAD for Java kullanarak AutoCAD görüntülerini, belirli düzenleri, IFC, STL dosyalarını PDF, BMP, PNG'ye dışa aktarın. Adım adım öğreticilerimizle iş akışınızı basitleştirin. 
+AutoCAD görüntülerini, belirli yerleşimleri, IFC, STL dosyalarını PDF, BMP, PNG olarak Aspose.CAD for Java ile dışa aktarın. Adım‑adım öğreticilerimizle iş akışınızı basitleştirin. 
 
 ### DGN Dışa Aktarma Seçenekleri
-[DGN Export Options](./dgn-export-options/)
+[DGN Dışa Aktarma Seçenekleri](./dgn-export-options/)
 
 DGN dosyalarını DWG paketlerinin bir parçası olarak dışa aktarın veya DGN kaynaklarından doğrudan raster görüntüler oluşturun.
 
 ### Diğer CAD İşlemleri
-[Other CAD Operations](./other-cad-operations/)
+[Diğer CAD İşlemleri](./other-cad-operations/)
 
-DGN öğelerini yönetin, filigran ekleyin ve çıktılarınızın görsel çekiciliğini ve güvenliğini artıran çeşitli işlemler gerçekleştirin.
+ DGN öğelerini işleme, filigran ekleme ve çıktılarınızın görsel çekiciliğini ve güvenliğini artıran çeşitli işlemler gerçekleştirme.
 
-## CAD'i SVG'ye Nasıl Dışa Aktarılır
+## CAD'i SVG Olarak Dışa Aktarma
 
-`Image` Aspose.CAD'in CAD dosyalarını yüklemek ve manipüle etmek için kullanılan temel sınıfıdır. `SvgOptions` sayfa boyutu ve metin renderleme gibi SVG dışa aktarma parametrelerini tanımlayan bir sınıftır. Aspose.CAD ile CAD'i SVG'ye dışa aktarmak basittir. Kaynak dosyayı yükleyin, bir `SvgOptions` örneği oluşturun ve `save` metodunu çağırın. **Direct answer:** `Image.load("file.dwg")` kullanın, `SvgOptions`'ı yapılandırın (ör. sayfa boyutunu ayarlayın, metni yol olarak etkinleştirin), ardından `image.save("output.svg", svgOptions)` çağırın. Bu, modern bir tarayıcıda kalite kaybı olmadan görüntülenebilen tam vektör SVG üretir.
+CAD dosyanızı yükleyin ve bir `SvgOptions` örneğiyle `save` çağırın — iki satırda tam SVG dışa aktarma budur. `Image.load("file.dwg")` kullanarak, `SvgOptions` (örneğin sayfa boyutu ayarlama ve metni‑yollar‑olarak‑etkinleştirme) yapılandırarak ve `image.save("output.svg", svgOptions)` çağırarak modern tarayıcılarda mükemmel görüntülenen tamamen vektörel bir SVG elde edersiniz.
 
-`SvgOptions` sayfa boyutu, metin renderleme modu ve yazı tiplerinin gömülüp gömülmeyeceği gibi SVG dışa aktarma ayarlarını yapılandırır.
+`Image` Aspose.CAD'in CAD dosyalarını yükleyen ve manipüle eden temel sınıfıdır. **Tanım:** `Image` sınıfı, bellekte tek bir CAD belgesini temsil eder ve renderleme ve dönüşüm için yöntemler sağlar. `SvgOptions` sayfa boyutu, metin renderleme modu ve fontların gömülüp gömülmeyeceği gibi SVG dışa aktarma ayarlarını yapılandırır.
 
-## CAD'i STL'ye Nasıl Dışa Aktarılır
+## CAD'i STL Olarak Dışa Aktarma
 
-`Image` Aspose.CAD'in CAD dosyalarını yüklemek ve manipüle etmek için kullanılan temel sınıfıdır. `StlOptions` STL çıktı formatını ve ikili/ASCII modunu belirten bir sınıftır. 3D baskı iş akışları için CAD modellerini STL'ye dışa aktarabilirsiniz. **Direct answer:** CAD dosyasını `Image.load` ile yükleyin, bir `StlOptions` nesnesi oluşturun (`setBinaryMode(true/false)` ile ikili veya ASCII seçin), ardından `image.save("model.stl", stlOptions)` çağırın. Oluşan STL, çoğu dilimleyici için gereken ağ topolojisini içerir.
+STL'ye dışa aktarmak, CAD geometrisini 3‑D yazıcılara beslemenizi sağlar. Direkt cevap: CAD dosyasını `Image.load` ile yükleyin, bir `StlOptions` nesnesi oluşturun (`setBinaryMode(true/false)` ile ikili ya da ASCII seçin) ve ardından `image.save("model.stl", stlOptions)` çağırın. Oluşan STL, çoğu dilimleyici için gerekli ağ topolojisini içerir.
 
-`StlOptions` STL çıktı formatını tanımlar; daha küçük dosyalar için ikili, insan tarafından okunabilir çıktı için ASCII seçmenizi sağlar.
+`StlOptions` STL çıkış formatını tanımlar; daha küçük dosyalar için ikili, insan‑okunabilir çıktı için ASCII seçebilir ve birim ölçeklendirmesini ayarlayabilir. **Tanım:** `StlOptions`, oluşturulan STL dosyasının ikili (kompakt) ya da ASCII (okunabilir) olmasını kontrol eden ve birim ölçeklendirmesi ayarlayabilen bir yapılandırma sınıfıdır.
 
-## DWFX'i PDF'ye Nasıl Dönüştürülür
+## DWFX'i PDF'ye Dönüştürme
 
-`Image` Aspose.CAD'in CAD dosyalarını yüklemek ve manipüle etmek için kullanılan temel sınıfıdır. `PdfOptions` PDF sürümünü, uyumluluğunu ve sıkıştırma ayarlarını kontrol eden bir sınıftır. Autodesk Design Review tarafından sıklıkla oluşturulan DWFX dosyaları, diğer CAD formatlarıyla aynı `PdfOptions` iş akışı kullanılarak PDF'ye dönüştürülebilir. **Direct answer:** `Image.load("file.dwfx")` ile DWFX dosyasını yükleyin, bir `PdfOptions` örneği oluşturun (gerekirse uyumluluk seviyesini ayarlayın) ve `image.save("output.pdf", pdfOptions)` ile kaydedin. Dönüşüm vektör verilerini ve katmanları korur.
+DWFX dosyasını PDF'ye dönüştürmek, DWG için kullanılan aynı iki‑adımlı modeli izler. Direkt cevap: `Image.load("file.dwfx")`, bir `PdfOptions` örneği oluşturun (gerekirse uyumluluk seviyesini ayarlayın) ve ardından `image.save("output.pdf", pdfOptions)`. Dönüşüm vektör verisini ve katmanları korur, güvenilir bir PDF arşivi üretir.
 
-`PdfOptions` PDF sürümünü, uyumluluğu (PDF/A, PDF/X) ve sıkıştırma ayarlarını belirlemenizi sağlar.
+`PdfOptions` PDF sürümünü, uyumluluğu (PDF/A, PDF/X) ve sıkıştırma ayarlarını belirlemenizi sağlar. **Tanım:** `PdfOptions`, PDF çıktısının sürümü, PDF/A uyumluluğu, görüntü sıkıştırması ve font gömme gibi özelliklerini kontrol eden seçenek sınıfıdır.
 
-## DWG'yi Görüntüye Nasıl Render'lanır
+## DWG'yi Görüntüye Renderleme
 
-`Image` Aspose.CAD'in CAD dosyalarını yüklemek ve manipüle etmek için kullanılan temel sınıfıdır. `RasterizationOptions` DPI ve arka plan rengi gibi raster çıktı parametrelerini tanımlayan bir sınıftır. DWG'yi raster görüntüye (PNG, JPEG, BMP) renderlemek, bir `RasterizationOptions` nesnesi oluşturmayı, istenen çözünürlüğü ayarlamayı ve çıktıyı kaydetmeyi içerir. **Direct answer:** `Image.load("file.dwg")` kullanın, `RasterizationOptions`'ı yapılandırın (ör. yüksek kaliteli çıktı için `setResolution(300)`), ardından `image.save("preview.png", rasterOptions)` çağırın. Bu, ön izleme oluşturma veya raporlara çizim ekleme için idealdir.
+DWG'yi raster görüntüye (PNG, JPEG, BMP) renderlemek ön izlemeler için faydalıdır. Direkt cevap: `Image.load("file.dwg")`, `RasterizationOptions` (örneğin yüksek‑kalite çıktı için `setResolution(300)`) yapılandırın ve ardından `image.save("preview.png", rasterOptions)` çağırın. Bu, raporlar veya web küçük resimleri için uygun, piksel‑tam bir ön izleme oluşturur. Oluşan PNG, orijinal hat kalınlıklarını ve renkleri korur; belgeler veya UI ön izlemeleri için idealdir.
 
-`RasterizationOptions` raster dışa aktarmalar için DPI, arka plan rengi ve anti‑aliasing'i kontrol eder.
+`RasterizationOptions` DPI, arka plan rengi, anti‑aliasing ve diğer raster‑özel ayarları kontrol eder. **Tanım:** `RasterizationOptions`, vektörel CAD verisinin bitmap formatlarına rasterleştirilme şeklini tanımlayan sınıftır; çözünürlük ve renk işleme gibi parametreleri içerir.
 
-## CAD Düzenini PDF'ye Nasıl Dışa Aktarılır
+## CAD Yerleşimini PDF Olarak Dışa Aktarma
 
-`PdfOptions` PDF sürümünü, uyumluluğunu ve sıkıştırma ayarlarını kontrol eden bir sınıftır. Çizimdeki belirli bir düzen için **export CAD layout PDF** yapmanız gerekiyorsa, kaydetmeden önce `PdfOptions` üzerindeki `LayoutName` özelliğini ayarlayın. **Direct answer:** Çizimi yükledikten sonra `pdfOptions.setLayoutName("Layout1")` (kendi düzen adınızla değiştirin) atayın, ardından `image.save("layout.pdf", pdfOptions)` çağırın. Yalnızca seçilen düzen renderlanır, dosya boyutu küçük kalır.
+Sadece belirli bir yerleşime ihtiyacınız varsa, `PdfOptions` üzerindeki `LayoutName` özelliğini kaydetmeden önce ayarlayın. Direkt cevap: çizimi yükledikten sonra `pdfOptions.setLayoutName("Layout1")` (kendi yerleşim adınızı girin) atayın ve ardından `image.save("layout.pdf", pdfOptions)` çağırın. Sadece seçilen yerleşim render edilir, dosya boyutu küçük kalır.
 
-`PdfOptions` ayrıca arşivleme amaçları için sayfa boyutu, kenar boşlukları ve PDF/A uyumluluğunu destekler.
+`PdfOptions` ayrıca sayfa boyutu, kenar boşlukları ve arşivleme amaçlı PDF/A uyumluluğunu destekler. **Tanım:** `PdfOptions` sınıfı, çok‑yerleşimli bir CAD dosyasında tek bir yerleşime sınırlama getiren `setLayoutName` metodunu içerir.
 
-## Java'da DWG'yi PDF'ye Nasıl Dönüştürülür (dwg to pdf java)
+## Java'da DWG'yi PDF'ye Dönüştürme (dwg to pdf java)
 
-`PdfOptions` PDF sürümünü, uyumluluğunu ve sıkıştırma ayarlarını kontrol eden bir sınıftır. Dönüştürme süreci diğer formatlarla aynıdır: DWG'yi `Image.load("file.dwg")` ile yükleyin, `PdfOptions`'ı yapılandırın ve `save` metodunu çağırın. **Direct answer:** `Image dwg = Image.load("drawing.dwg"); PdfOptions opts = new PdfOptions(); dwg.save("drawing.pdf", opts);` Bu iki adımlı desen, Aspose.CAD tarafından desteklenen herhangi bir DWG sürümü için çalışır.
+DWG'yi PDF'ye dönüştürmek, diğer formatlarla aynı modeli izler. Direkt cevap:  
 
-`PdfOptions` çizgi kalınlıklarının, katmanların ve metnin PDF çıktısında eksiksiz bir şekilde yeniden üretilmesini sağlar.
+```java
+Image dwg = Image.load("drawing.dwg");
+PdfOptions opts = new PdfOptions();
+dwg.save("drawing.pdf", opts);
+```  
 
-## Yaygın Sorunlar ve Çözümler
-- **Missing fonts:** `FontSettings` kullanarak mevcut olmayan yazı tiplerini sistem alternatifleriyle değiştirin.  
-- **Large files causing memory pressure:** Akış modunu etkinleştirin ve Java yığın boyutunu artırın (`-Xmx2g` veya daha yüksek).  
-- **Incorrect layout rendering:** Kaydetmeden önce `ImageOptions` içinde düzen adını açıkça ayarlayın.  
-- **License not applied:** Lisans dosyası yolunu doğrulayın ve herhangi bir dönüşümden önce `License.setLicense` metodunu çağırın.
+Bu iki‑satırlık kod parçacığı, Aspose.CAD tarafından desteklenen herhangi bir DWG sürümü için çalışır, hat kalınlıklarını, katmanları ve metni korur. `PdfOptions`'ı sayfa boyutu, PDF/A uyumluluğu ve sıkıştırma ayarları için özelleştirebilirsiniz. Aynı `PdfOptions` örneğini birden çok dönüşümde yeniden kullanmak performansı artırır ve bellek yükünü azaltır.
 
-## Sıkça Sorulan Sorular
+`PdfOptions`, satır ağırlıkları, katmanlar ve metnin PDF çıktısında eksiksiz olarak yeniden üretilmesini sağlar. **Tanım:** `PdfOptions`, kaydetme işlemi sırasında PDF sürümünü, uyumluluk seviyesini, sıkıştırmayı ve yerleşim seçimini belirler.
 
-**Q: Tek bir çalıştırmada birden fazla CAD dosyasını PDF'ye dönüştürebilir miyim?**  
-A: Evet, dosya yolu koleksiyonunu döngüyle işleyin, her birini `Image.load` ile yükleyin ve aynı `PdfOptions` örneğini kullanarak kaydedin.
+## Yaygın sorunlar ve çözümler
+- **Eksik yazı tipleri:** Kullanılamayan yazı tiplerini sistem alternatifleriyle değiştirmek için `FontSettings` kullanın.  
+- **Büyük dosyalar bellek baskısı oluşturuyor:** Akış modunu etkinleştirin ve Java yığın boyutunu artırın (`-Xmx2g` veya daha yüksek).  
+- **Yanlış yerleşim renderı:** Kaydetmeden önce `ImageOptions` içinde yerleşim adını açıkça ayarlayın.  
+- **Lisans uygulanmadı:** Lisans dosyası yolunu doğrulayın ve herhangi bir dönüşümden önce `License.setLicense` çağırın.
 
-**Q: Aspose.CAD PDF'ye dönüştürürken katmanları korur mu?**  
-A: Katmanlar PDF içinde düzleştirilir, ancak PDF/A‑2b'ye dışa aktararak katman bilgilerini koruyabilirsiniz; bu, vektör verilerini sağlam tutar.
+## Sık Sorulan Sorular
 
-**Q: Bir CAD dosyasını tek bir işlemde hem PDF hem de SVG'ye dönüştürmek mümkün mü?**  
-A: Tek bir çağrı iki formatı üretemez, ancak yüklenmiş `Image` nesnesini yeniden kullanıp farklı seçeneklerle iki kez `save` çağırabilirsiniz.
+**S: Birden fazla CAD dosyasını tek seferde PDF'ye dönüştürebilir miyim?**  
+C: Evet, dosya yolu koleksiyonunu döngüye alın, her birini `Image.load` ile yükleyin ve aynı `PdfOptions` örneğini kullanarak kaydedin.
 
-**Q: Şifre korumalı DWG dosyalarını nasıl yönetebilirim?**  
-A: Dosyayı yüklerken şifreyi sağlayın: `Image.load("file.dwg", new LoadOptions { Password = "secret" })`. `LoadOptions` şifre gibi yükleme parametrelerini belirlemenizi sağlayan bir sınıftır.
+**S: Aspose.CAD PDF'ye dönüştürürken katmanları korur mu?**  
+C: Katmanlar PDF içinde düzleştirilir, ancak PDF/A‑2b olarak dışa aktararak vektör verisini koruyabilirsiniz.
 
-**Q: Büyük toplu işlemler için dönüşüm hızını artırmanın en iyi yolu nedir?**  
-A: Dosyaları paralel işlemek için bir iş parçacığı havuzu kullanın ve tekrar eden tahsislerden kaçınmak için `PdfOptions`/`SvgOptions` nesnelerini yeniden kullanın.
+**S: Bir CAD dosyasını aynı anda PDF ve SVG olarak dışa aktarmak mümkün mü?**  
+C: Tek bir çağrı iki format üretemez, ancak aynı `Image` nesnesini yeniden kullanıp farklı seçeneklerle iki kez `save` yapabilirsiniz.
+
+**S: Şifre korumalı DWG dosyalarını nasıl yönetirim?**  
+C: Dosyayı yüklerken şifreyi sağlayın: `Image.load("file.dwg", new LoadOptions { Password = "secret" })`. `LoadOptions`, şifre gibi yükleme parametrelerini belirlemenizi sağlayan bir sınıftır.
+
+**S: Büyük toplu işlemler için dönüşüm hızını artırmanın en iyi yolu nedir?**  
+C: Dosyaları paralel işlemek için bir iş parçacığı havuzu kullanın ve `PdfOptions`/`SvgOptions` nesnelerini tekrar tekrar oluşturmak yerine yeniden kullanın.
 
 ## Sonuç
 
-Artık Aspose.CAD for Java kullanarak **convert CAD to PDF** ve ilgili dışa aktarma senaryoları için eksiksiz bir araç kutusuna sahipsiniz. Basit tek dosya dönüşümlerinden toplu işlem hatlarına, web gösterimi için SVG'den 3D baskı için STL'ye kadar, kütüphane dış bağımlılıklar olmadan yüksek doğrulukta sonuçlar verir. Aşağıdaki bağlantılı öğreticileri inceleyerek her uzmanlık alanına daha derinlemesine dalın ve seçeneklerle deney yaparak projeniz için performans ve çıktı kalitesini ince ayar yapın.
+Aspose.CAD for Java kullanarak **CAD'i PDF olarak kaydetme** ve ilgili dışa aktarma senaryoları için eksiksiz bir araç setine sahipsiniz. Tek dosya dönüşümlerinden yüksek verimli toplu boru hatlarına, web gösterimi için SVG'den 3‑D baskı için STL'ye kadar, kütüphane dış bağımlılıklar olmadan yüksek doğruluklu sonuçlar verir. Aşağıdaki bağlantılı öğreticileri keşfederek her bir uzmanlık alanına daha derinlemesine dalın, performansı ince ayarlamak için seçeneklerle deney yapın ve kodu kendi hizmetlerinize entegre edin.
 
 ---
 
-**Son Güncelleme:** 2026-08-02  
-**Test Edilen Versiyon:** Aspose.CAD for Java 24.11 (yazım zamanındaki en son sürüm)  
+**Son Güncelleme:** 2026-12-08  
+**Test Edilen Sürümler:** Aspose.CAD for Java 24.11 (yazım anındaki en yeni)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
 
-## İlgili Öğreticiler
 
-- [Aspose.CAD for Java Kullanarak CAD'i SVG'ye Dışa Aktar](/cad/java/cad-to-pdf-and-svg-export-options/export-to-svg/)
-- [CAD'i PNG Olarak Kaydet – Aspose.CAD for Java Kullanarak CAD Çizimini Raster Görüntü Formatına Dönüştür](/cad/java/cad-drawing-conversion/convert-cad-drawing-to-raster-image/)
-- [Görüntüyü DXF'ye Dönüştür - Aspose.CAD for Java Kullanarak Görüntüleri DXF Formatına Dışa Aktar](/cad/java/additional-features/export-images-to-dxf/)
+## İlgili öğreticiler
+
+- [Aspose.CAD for Java Kullanarak CAD'i SVG Olarak Dışa Aktarma](/cad/java/cad-to-pdf-and-svg-export-options/export-to-svg/)
+- [CAD'i PNG Olarak Kaydet – Aspose.CAD for Java Kullanarak CAD Çizimini Raster Görüntü Formatına Dönüştürme](/cad/java/cad-drawing-conversion/convert-cad-drawing-to-raster-image/)
+- [Görüntüyü DXF'e Dönüştür - Aspose.CAD for Java Kullanarak Görüntüleri DXF Formatına Dışa Aktarma](/cad/java/additional-features/export-images-to-dxf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
