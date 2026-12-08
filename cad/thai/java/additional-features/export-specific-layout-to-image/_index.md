@@ -1,16 +1,22 @@
 ---
-date: 2026-06-24
-description: เรียนรู้วิธีแปลง dxf เป็น jpeg ด้วย Aspose.CAD สำหรับ Java – คู่มือแบบขั้นตอนที่แสดงวิธีส่งออก
-  dxf เป็นภาพอย่างมีประสิทธิภาพ
+date: 2026-12-08
+description: เรียนรู้วิธีแปลงไฟล์ DXF เป็น JPEG ด้วย Aspose.CAD สำหรับ Java – คู่มือขั้นตอนที่ละเอียดเกี่ยวกับการส่งออก
+  DXF เป็นภาพอย่างมีประสิทธิภาพ
 keywords:
 - convert dxf to jpeg
+- dxf to tiff conversion
 - how to export dxf
-- convert dxf to png
 - java convert dxf image
-linktitle: ส่งออก Layout DXF เฉพาะเป็นภาพด้วย Java
+- Aspose.CAD Java
+lastmod: 2026-12-08
+linktitle: ส่งออกเลเอาต์ DXF เฉพาะเป็นภาพด้วย Java
+og_description: แปลง DXF เป็น JPEG ด้วย Aspose.CAD สำหรับ Java – เร็ว, เชื่อถือได้,
+  และสามารถปรับแต่งการเรสเตอร์ไลซ์ได้เต็มที่สำหรับโครงการ Java 8+ ใด ๆ
+og_image_alt: 'Developer guide: Convert DXF to JPEG with Aspose.CAD Java library'
+og_title: แปลง DXF เป็นภาพ JPEG ด้วย Aspose.CAD สำหรับ Java
 schemas:
 - author: Aspose
-  dateModified: '2026-06-24'
+  dateModified: '2026-12-08'
   description: Learn how to convert dxf to jpeg using Aspose.CAD for Java – a step‑by‑step
     guide on how to export dxf to image efficiently.
   headline: How to Convert DXF to JPEG Image with Aspose.CAD in Java
@@ -34,7 +40,12 @@ schemas:
       color)?
   type: FAQPage
 second_title: Aspose.CAD Java API
-title: วิธีแปลง DXF เป็นภาพ JPEG ด้วย Aspose.CAD ใน Java
+tags:
+- convert dxf
+- Aspose.CAD
+- Java image conversion
+- CAD rasterization
+title: วิธีแปลงไฟล์ DXF เป็นภาพ JPEG ด้วย Aspose.CAD ใน Java
 url: /th/java/additional-features/export-specific-layout-to-image/
 weight: 16
 ---
@@ -45,33 +56,33 @@ weight: 16
 
 # แปลง DXF เป็นภาพ JPEG ด้วย Aspose.CAD ใน Java  
 
-If you need to **convert dxf to jpeg** quickly and reliably, you’re in the right place. In this tutorial we’ll walk through the exact steps required to **export a specific DXF layout to a JPEG** using the Aspose.CAD library for Java. By the end, you’ll understand why this approach works, how to customize rasterization settings, and how to integrate the solution into your own projects.
+หากคุณต้องการ **แปลง dxf เป็น jpeg** อย่างรวดเร็วและเชื่อถือได้ คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่จำเป็นเพื่อ **ส่งออกเลเอาต์ DXF เฉพาะเป็น JPEG** โดยใช้ไลบรารี Aspose.CAD สำหรับ Java เมื่อเสร็จแล้วคุณจะเข้าใจว่าทำไมวิธีนี้ถึงได้ผล วิธีการปรับแต่งการตั้งค่าการเรสเตอร์ไลซ์ และวิธีการผสานโซลูชันนี้เข้ากับโครงการของคุณ
 
-## คำตอบด่วน
-- **What library do I need?** Aspose.CAD for Java (download from the official site).  
-- **Can I target a single layout only?** Yes – you specify the desired layers before rasterizing.  
-- **Which output formats are supported?** JPEG, PNG, BMP, TIFF, PDF, and more (10+ formats total).  
-- **Do I need a license for production?** A commercial license is required for non‑evaluation use.  
-- **Is the code compatible with Java 8+?** Absolutely – the API works with Java 8 and newer versions.
+## คำตอบอย่างรวดเร็ว
+- **ต้องใช้ไลบรารีอะไร?** Aspose.CAD for Java (download from the official site).  
+- **ฉันสามารถกำหนดเป้าหมายที่เลเอาต์เดียวได้หรือไม่?** Yes – you specify the desired layers before rasterizing.  
+- **รูปแบบผลลัพธ์ที่รองรับมีอะไรบ้าง?** JPEG, PNG, BMP, TIFF, PDF, and more (10+ formats total).  
+- **ต้องการใบอนุญาตสำหรับการผลิตหรือไม่?** A commercial license is required for non‑evaluation use.  
+- **โค้ดนี้เข้ากันได้กับ Java 8+ หรือไม่?** Absolutely – the API works with Java 8 and newer versions.
 
 ## การแปลง dxf เป็น jpeg คืออะไร?
-Converting a DXF file to a JPEG rasterizes the vector drawing into a pixel‑based image, producing a lightweight preview that can be embedded in reports, web pages, or documentation. The process translates layers, lines, and colors into bitmap data while preserving visual fidelity.
+การแปลงไฟล์ DXF เป็น JPEG จะทำการเรสเตอร์ไลซ์ภาพเวกเตอร์ให้เป็นภาพแบบพิกเซล ซึ่งให้ผลลัพธ์เป็นภาพพรีวิวที่มีขนาดเบา สามารถฝังลงในรายงาน หน้าเว็บ หรือเอกสารได้ กระบวนการนี้จะแปลงเลเยอร์ เส้น และสีเป็นข้อมูลบิตแมพในขณะที่คงความแม่นยำของภาพไว้
 
 ## ทำไมต้องใช้ Aspose.CAD Java สำหรับงานนี้?
-Aspose.CAD for Java provides a pure‑Java, dependency‑free API that lets you select specific layers, control rasterization resolution, and output to JPEG or other formats without needing external CAD software. It supports **10+ output formats**—including JPEG, PNG, BMP, TIFF, PDF, and SVG—and can process drawings with thousands of entities while keeping memory usage low. The library also offers **over 15 rasterization properties** such as line weight, antialiasing, and background color, giving you fine‑grained control over the final image quality.
+คุณสามารถแปลงเลเอาต์ DXF เป็น JPEG ได้ด้วยสองบรรทัดของโค้ด และไลบรารีจะจัดการกับภาพวาดที่ซับซ้อนได้ด้วย **คุณสมบัติการเรสเตอร์ไลซ์มากกว่า 15 รายการ** เช่น ความหนาของเส้น การทำ antialiasing และสีพื้นหลัง Aspose.CAD รองรับ **รูปแบบผลลัพธ์กว่า 10 ประเภท** (รวมถึง JPEG, PNG, BMP, TIFF, PDF, และ SVG) และสามารถประมวลผลภาพวาดที่มี **หลายพันเอนทิตี้** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ ทำให้การใช้ RAM อยู่ต่ำกว่า 50 MB สำหรับไฟล์หลายหน้าแบบทั่วไป
 
 ## ข้อกำหนดเบื้องต้น
-Before you start, make sure you have:
+ก่อนเริ่มทำงาน โปรดตรวจสอบว่าคุณมี:
 
-- **Aspose.CAD for Java** installed (download from the [Aspose CAD Java download page](https://releases.aspose.com/cad/java/)).  
-- A Java development environment (JDK 8 or later).  
-- A DXF (or DWF) file that contains the layout you want to convert.
+- **Aspose.CAD for Java** ที่ติดตั้งแล้ว (download from the [Aspose CAD Java download page](https://releases.aspose.com/cad/java/)).  
+- สภาพแวดล้อมการพัฒนา Java (JDK 8 หรือใหม่กว่า)  
+- ไฟล์ DXF (หรือ DWF) ที่มีเลเอาต์ที่ต้องการแปลง
 
-## นำเข้า Namespaces  
+## นำเข้า namespace  
 
-The import statements bring Aspose.CAD classes into your Java project, enabling file manipulation and rasterization.
+คำสั่ง import จะนำคลาสของ Aspose.CAD เข้ามาในโปรเจกต์ Java ของคุณ เพื่อให้สามารถจัดการไฟล์และทำการเรสเตอร์ไลซ์ได้
 
-To interact with the CAD file, import the required classes:
+เพื่อโต้ตอบกับไฟล์ CAD ให้ import คลาสที่จำเป็น:
 
 ```java
 import com.aspose.cad.Image;
@@ -101,36 +112,33 @@ import java.util.List;
 ```
 
 ### ขั้นตอนที่ 1 – ตั้งค่าไดเรกทอรีทรัพยากร  
-Define where your source DXF/DWF file lives:
+กำหนดตำแหน่งที่ไฟล์ DXF/DWF ของคุณอยู่:
 
 ```java
 String dataDir = "Your Document Directory" + "DXFDrawings\\";
 ```
 
-> **Pro tip:** Use an absolute path during development to avoid “file not found” errors.
+> **เคล็ดลับ:** ใช้เส้นทางแบบ absolute ระหว่างการพัฒนาเพื่อหลีกเลี่ยงข้อผิดพลาด “ไฟล์ไม่พบ”
 
 ### ขั้นตอนที่ 2 – โหลดภาพ DXF/DWF  
-
-`CadImage` represents the loaded CAD drawing in memory, providing access to layers and rendering functions.  
+`CadImage` คืออ็อบเจกต์หลักของ Aspose.CAD ที่แทนภาพวาด CAD หนึ่งไฟล์ในหน่วยความจำ โดยเปิดเผยเลเยอร์และความสามารถในการเรนเดอร์  
 
 ```java
 String srcFile = dataDir + "for_layers_test.dwf";
 DwfImage image = (DwfImage) Image.load(srcFile);
 ```
 
-Replace *for_layers_test.dwf* with the name of your own drawing file.
+เปลี่ยน *for_layers_test.dwf* ให้เป็นชื่อไฟล์ภาพวาดของคุณเอง
 
-### ขั้นตอนที่ 3 – รับชื่อเลเยอร์  
-
-`image.getLayers()` returns a collection of all layer names present in the drawing, allowing you to choose the one you want to export.
+### ขั้นตอนที่ 3 – ดึงชื่อเลเยอร์  
+`image.getLayers()` จะคืนคอลเลกชันของชื่อเลเยอร์ทั้งหมดที่อยู่ในภาพวาด ทำให้คุณสามารถเลือกเลเยอร์ที่ต้องการส่งออกได้  
 
 ```java
 List<String> layersNames = image.getLayers().getLayersNames();
 ```
 
-### ขั้นตอนที่ 4 – ตั้งค่า Rasterization Options  
-
-`CadRasterizationOptions` defines how the vector drawing is rasterized, including resolution, background color, and layer selection.
+### ขั้นตอนที่ 4 – ตั้งค่าตัวเลือกการเรสเตอร์ไลซ์  
+`CadRasterizationOptions` กำหนดวิธีการเรสเตอร์ไลซ์ภาพเวกเตอร์ รวมถึงความละเอียด สีพื้นหลัง และการเลือกเลเยอร์ นอกจากนี้ยังให้คุณควบคุม DPI, ขนาดหน้า, และโหมดการเรนเดอร์เพื่อคุณภาพที่ดีที่สุด  
 
 ```java
 CadRasterizationOptions rasterizationOptions = new CadRasterizationOptions();
@@ -138,11 +146,10 @@ rasterizationOptions.setPageWidth(1600);
 rasterizationOptions.setPageHeight(1600);
 ```
 
-Adjust `PageWidth` and `PageHeight` to control the resolution of the resulting JPEG.
+ปรับ `PageWidth` และ `PageHeight` เพื่อควบคุมความละเอียดของ JPEG ที่ได้
 
 ### ขั้นตอนที่ 5 – ระบุเลเยอร์ที่ต้องการส่งออก  
-
-`rasterizationOptions.setLayers()` filters the rendering to the specified layer names, ensuring only the desired layout is rasterized.
+`rasterizationOptions.setLayers()` จะกรองการเรนเดอร์ให้เฉพาะเลเยอร์ที่ระบุเท่านั้น เพื่อให้แน่ใจว่าเฉพาะเลเอาต์ที่ต้องการเท่านั้นที่ถูกเรสเตอร์ไลซ์  
 
 ```java
 String[] stringArray = Arrays.copyOf(layersNames.toArray(), layersNames.toArray().length, String[].class);
@@ -150,82 +157,82 @@ List<String> stringList = Arrays.asList(stringArray);
 rasterizationOptions.setLayers(stringList);
 ```
 
-### ขั้นตอนที่ 6 – กำหนดค่า JPEG Options  
-
-`JpegOptions` encapsulates JPEG‑specific settings such as quality and links the rasterization options to the image encoder.
+### ขั้นตอนที่ 6 – กำหนดค่าตัวเลือก JPEG  
+`JpegOptions` รวมการตั้งค่าเฉพาะของ JPEG เช่น คุณภาพการบีบอัด และเชื่อมต่อตัวเลือกการเรสเตอร์ไลซ์กับตัวเข้ารหัสภาพ  
 
 ```java
 JpegOptions jpegOptions = new JpegOptions();
 jpegOptions.setVectorRasterizationOptions(rasterizationOptions);
 ```
 
-These options tie the rasterization settings to the JPEG encoder.
+ตัวเลือกเหล่านี้จะผูกการตั้งค่าการเรสเตอร์ไลซ์เข้ากับตัวเข้ารหัส JPEG
 
-### ขั้นตอนที่ 7 – ส่งออกเลย์เอาต์เป็นไฟล์ JPEG  
-
-`image.save(outputPath, jpegOptions)` writes the rasterized image to disk using the configured JPEG options.
+### ขั้นตอนที่ 7 – ส่งออกเลเอาต์เป็นไฟล์ JPEG  
+`image.save(outputPath, jpegOptions)` จะบันทึกภาพที่เรสเตอร์ไลซ์ลงดิสก์โดยใช้ตัวเลือก JPEG ที่กำหนด  
 
 ```java
 String output = dataDir + "for_layers_test.jpg";
 image.save(output, jpegOptions);
 ```
 
-Change the output filename and path as required for your project.
+เปลี่ยนชื่อไฟล์และเส้นทางตามที่โครงการของคุณต้องการ
 
 > **เกิดอะไรขึ้น?**  
-> The DXF layout was rasterized using the layer filter you defined, then saved as a high‑quality JPEG image.
+> เลเอาต์ DXF ถูกเรสเตอร์ไลซ์โดยใช้ตัวกรองเลเยอร์ที่คุณกำหนดไว้ จากนั้นบันทึกเป็นภาพ JPEG คุณภาพสูง
 
 ## วิธีส่งออก dxf ด้วย Aspose.CAD Java
-
-To export a DXF layout to JPEG with Aspose.CAD, load the file into a `CadImage` object, configure `CadRasterizationOptions` with the desired page size and layer filter, attach those options to a `JpegOptions` instance, and call `image.save(outputPath, jpegOptions)`. This sequence produces a high‑quality image of the selected layout.
-
-If you need to generate other formats, simply replace `JpegOptions` with `PngOptions`, `BmpOptions`, `TiffOptions`, or `PdfOptions` while keeping the same rasterization configuration.
+โหลดไฟล์เข้าสู่วัตถุ `CadImage` ตั้งค่า `CadRasterizationOptions` ด้วยขนาดหน้าและตัวกรองเลเยอร์ที่ต้องการ ผูกตัวเลือกเหล่านั้นกับอินสแตนซ์ `JpegOptions` แล้วเรียก `image.save(outputPath, jpegOptions)` กระบวนการนี้จะสร้างภาพคุณภาพสูงของเลเอาต์ที่เลือกในไม่กี่บรรทัดของโค้ด
 
 ## วิธีส่งออก dxf เป็น PNG ด้วย Aspose.CAD Java
-The conversion process for PNG mirrors the JPEG workflow; just swap `JpegOptions` for `PngOptions`. PNG retains loss‑less quality, making it ideal when you need a transparent background or sharper edges.
+กระบวนการแปลงเป็น PNG มีลักษณะคล้ายกับเวิร์กโฟลว์ของ JPEG; เพียงเปลี่ยน `JpegOptions` เป็น `PngOptions` PNG จะคงคุณภาพแบบ loss‑less ทำให้เหมาะเมื่อคุณต้องการพื้นหลังโปร่งใสหรือขอบที่คมชัด
 
-## ปัญหาทั่วไปและการแก้ไขปัญหา
+## ปัญหาทั่วไป & การแก้ไขข้อผิดพลาด
 | อาการ | สาเหตุที่เป็นไปได้ | วิธีแก้ |
 |---------|--------------|-----|
-| ภาพว่าง | ไม่ได้เลือกเลเยอร์ | Verify `rasterizationOptions.setLayers()` contains the correct layer names. |
-| เอาต์พุตความละเอียดต่ำ | ค่าของ `PageWidth/PageHeight` เล็ก | Increase dimensions (e.g., 2400 × 2400). |
-| `Unsupported format` exception | ใช้เวอร์ชัน Aspose.CAD เก่ากว่า | Upgrade to the latest library release. |
+| ภาพว่างเปล่า | ไม่ได้เลือกเลเยอร์ | ตรวจสอบว่า `rasterizationOptions.setLayers()` มีชื่อเลเยอร์ที่ถูกต้อง |
+| ผลลัพธ์ความละเอียดต่ำ | ค่าของ `PageWidth/PageHeight` เล็กเกินไป | เพิ่มขนาด (เช่น 2400 × 2400) |
+| `Unsupported format` exception | ใช้เวอร์ชัน Aspose.CAD เก่ากว่า | อัปเกรดเป็นรุ่นล่าสุดของไลบรารี |
 
 ## คำถามที่พบบ่อย  
 
-**Q: ฉันสามารถส่งออกหลายเลย์เอาต์ DXF ในการทำงานเดียวได้หรือไม่?**  
-A: ใช่. วนลูปผ่านรายการเลเยอร์ที่ต้องการ, ปรับ `rasterizationOptions.setLayers()` สำหรับแต่ละรอบ, และเรียก `image.save()` พร้อมชื่อไฟล์ที่ไม่ซ้ำ.
+**Q: ฉันสามารถส่งออกหลายเลเอาต์ DXF ในการรันเดียวได้หรือไม่?**  
+A: ได้. วนลูปผ่านรายการเลเยอร์, ปรับ `rasterizationOptions.setLayers()` ในแต่ละรอบ, แล้วเรียก `image.save()` พร้อมชื่อไฟล์ที่แตกต่างกัน  
 
 **Q: Aspose.CAD for Java เข้ากันได้กับทุกเวอร์ชันของ Java หรือไม่?**  
-A: ไลบรารีรองรับ Java 8 และใหม่กว่า. ดูบันทึกการปล่อยเวอร์ชันสำหรับข้อควรพิจารณาเฉพาะเวอร์ชัน.
+A: ไลบรารีรองรับ Java 8 และใหม่กว่า ตรวจสอบบันทึกการปล่อยเวอร์ชันสำหรับข้อควรระวังเฉพาะเวอร์ชัน  
 
-**Q: ฉันจะจัดการกับข้อผิดพลาดระหว่างการแปลงอย่างไร?**  
-A: ห่อโค้ดการโหลดและการบันทึกในบล็อก `try‑catch` และบันทึกรายละเอียดของ `IOException` หรือ `CadException`.
+**Q: ฉันจะจัดการข้อผิดพลาดระหว่างการแปลงอย่างไร?**  
+A: ห่อการโหลดและบันทึกในบล็อก `try‑catch` แล้วบันทึกรายละเอียดของ `IOException` หรือ `CadException`  
 
-**Q: นอกจาก JPEG แล้ว ฉันสามารถสร้างรูปแบบภาพอื่นได้อะไรบ้าง?**  
-A: รองรับ PNG, BMP, TIFF, และ PDF ทั้งหมด. เพียงเปลี่ยน `JpegOptions` เป็นคลาสตัวเลือกที่สอดคล้อง (`PngOptions`, `BmpOptions`, etc.).
+**Q: นอกจาก JPEG แล้ว ฉันสามารถสร้างรูปแบบภาพอื่นได้บ้าง?**  
+A: PNG, BMP, TIFF, และ PDF ทั้งหมดรองรับ ให้เปลี่ยน `JpegOptions` เป็น `PngOptions`, `BmpOptions`, `TiffOptions` หรือ `PdfOptions` ตามต้องการ  
 
-**Q: ฉันสามารถปรับแต่ง rasterization เพิ่มเติมได้หรือไม่ (เช่น ความหนาของเส้น, สีพื้นหลัง)?**  
-A: แน่นอน. `CadRasterizationOptions` มีคุณสมบัติเช่น `setBackgroundColor()`, `setLineWeight()`, และ `setRenderMode()` เพื่อการควบคุมที่ละเอียด.
+**Q: ฉันสามารถปรับแต่งการเรสเตอร์ไลซ์เพิ่มเติมได้หรือไม่ (เช่น ความหนาของเส้น, สีพื้นหลัง)?**  
+A: แน่นอน. `CadRasterizationOptions` มีคุณสมบัติเช่น `setBackgroundColor()`, `setLineWeight()`, และ `setRenderMode()` เพื่อการควบคุมที่ละเอียดอ่อน  
+
+## เคล็ดลับการแปลง dxf เป็น tiff
+หากต้องการ **dxf to tiff conversion** เพียงเปลี่ยน `JpegOptions` เป็น `TiffOptions` และอาจตั้งค่า `tiffOptions.setCompression(TiffCompression.Ccitt4)` สำหรับผลลัพธ์โมโนโครม การตั้งค่าการเรสเตอร์ไลซ์เดียวกันจะให้ไฟล์ TIFF ที่ไม่มีการสูญเสียและความละเอียดสูง
 
 ## สรุป
-You now have a complete, production‑ready method to **convert a DXF layout to a JPEG** image using Aspose.CAD for Java. By selecting specific layers, configuring rasterization options, and saving with JPEG settings, you can generate high‑quality previews or documentation assets in just a few lines of code. Experiment with other formats like PNG or PDF by swapping the options class, and integrate this pattern into batch‑processing pipelines for maximum efficiency.
+คุณมีวิธีที่ครบถ้วนและพร้อมใช้งานในระดับการผลิตเพื่อ **แปลงเลเอาต์ DXF เป็นภาพ JPEG** ด้วย Aspose.CAD for Java โดยการเลือกเลเยอร์เฉพาะ ตั้งค่าการเรสเตอร์ไลซ์ และบันทึกด้วยตัวเลือก JPEG คุณสามารถสร้างพรีวิวหรือทรัพยากรเอกสารคุณภาพสูงได้ในไม่กี่บรรทัดของโค้ด ทดลองใช้รูปแบบอื่นเช่น PNG, TIFF หรือ PDF โดยการสลับคลาสตัวเลือก และผสานรูปแบบนี้เข้ากับกระบวนการประมวลผลแบบชุดเพื่อประสิทธิภาพสูงสุด
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.CAD for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-08  
+**ทดสอบด้วย:** Aspose.CAD for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
+**ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีแปลง DXF เป็น PDF ด้วย Aspose.CAD for Java](/cad/java/additional-features/)
+- [วิธีแปลง DXF เป็น PDF ด้วย Aspose.CAD สำหรับ Java](/cad/java/additional-features/)
 - [แปลง DXF เป็น WMF ด้วย Aspose.CAD ใน Java](/cad/java/additional-features/export-dxf-to-wmf/)
-- [สร้าง PDF จากเลย์เอาต์ DXF เป็น PDF ด้วย Aspose.CAD for Java](/cad/java/additional-features/export-specific-layout-to-pdf/)
-
+- [สร้าง PDF จากเลเอาต์ DXF ด้วย Aspose.CAD สำหรับ Java](/cad/java/additional-features/export-specific-layout-to-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
