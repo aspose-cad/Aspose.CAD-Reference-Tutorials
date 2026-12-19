@@ -1,17 +1,24 @@
 ---
-date: 2026-06-29
-description: เรียนรู้วิธี **create pdf from dxf** ใน Java ด้วย Aspose.CAD คู่มือแบบขั้นตอนนี้จะแสดงให้คุณทราบวิธี
-  **convert dxf to pdf**, **adjust PDF page size**, และ **increase JVM heap** สำหรับการวาดที่มีขนาดใหญ่
+date: 2026-12-19
+description: เรียนรู้วิธี **สร้าง pdf จาก dxf** ใน Java ด้วย Aspose.CAD คู่มือแบบ
+  step‑by‑step นี้จะแสดงวิธี **แปลง dxf เป็น pdf**, **ปรับขนาดหน้า PDF**, และ **เพิ่ม
+  JVM heap** สำหรับแบบร่างขนาดใหญ่
 keywords:
 - create pdf from dxf
 - adjust pdf page size
 - increase jvm heap
 - customize pdf page size
 - export cad drawing pdf
+lastmod: 2026-12-19
 linktitle: แปลง DXF เป็น PDF ด้วย Java
+og_description: สร้าง PDF จาก DXF ด้วย Aspose.CAD สำหรับ Java คู่มือนี้จะแสดงวิธีแปลง
+  dxf เป็น pdf, ปรับขนาดหน้า pdf, และเพิ่ม JVM heap สำหรับแบบร่างขนาดใหญ่ พร้อมโค้ดแบบ
+  step‑by‑step และเคล็ดลับการเพิ่มประสิทธิภาพ
+og_image_alt: 'Aspose.CAD tutorial: render DXF as PDF in Java'
+og_title: สร้าง PDF จาก DXF ด้วย Aspose.CAD สำหรับ Java
 schemas:
 - author: Aspose
-  dateModified: '2026-06-29'
+  dateModified: '2026-12-19'
   description: Learn how to **create pdf from dxf** in Java using Aspose.CAD. This
     step‑by‑step guide shows you how to **convert dxf to pdf**, **adjust PDF page
     size**, and **increase JVM heap** for large drawings.
@@ -49,16 +56,22 @@ schemas:
       to meet specific visual requirements.
     question: Can I customize the PDF output further?
   - answer: Yes, you can explore the capabilities of Aspose.CAD for Java by downloading
-      the free trial [here](https://releases.aspose.com/).
+      the free trial from the Aspose.CAD releases page [Aspose.CAD releases](https://releases.aspose.com/).
     question: Is there a trial version available?
   - answer: Visit the [Aspose.CAD forum](https://forum.aspose.com/c/cad/19) to seek
       assistance and connect with the community.
     question: How can I get support for Aspose.CAD for Java?
-  - answer: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/)
-      for testing purposes.
+  - answer: Yes, you can obtain a temporary license from the Aspose temporary license
+      page [Aspose temporary license](https://purchase.aspose.com/temporary-license/).
     question: Do I need a temporary license for testing?
   type: FAQPage
 second_title: Aspose.CAD Java API
+tags:
+- create pdf from dxf
+- Aspose.CAD
+- Java CAD conversion
+- PDF generation
+- JVM memory tuning
 title: สร้าง PDF จาก DXF ด้วย Aspose.CAD สำหรับ Java
 url: /th/java/additional-features/render-dxf-as-pdf/
 weight: 19
@@ -68,38 +81,45 @@ weight: 19
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# สร้าง PDF จาก DXF ด้วย Aspose.CAD สำหรับ Java
+# สร้าง PDF จาก DXF ด้วย Aspose.CAD for Java
 
 ## บทนำ
 
-หากคุณต้องการ **create PDF from DXF** ในแอปพลิเคชัน Java, Aspose.CAD for Java ให้โซลูชันที่เป็นระบบและมีคุณภาพสูง ไม่ว่าคุณจะกำลังสร้างตัวดู CAD, สร้างรายงาน, หรือทำงานอัตโนมัติของเอกสาร, การแปลง **CAD drawing to PDF** เป็นความต้องการทั่วไป ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด — ตั้งแต่การโหลดไฟล์ DXF ไปจนถึงการส่งออกเป็น PDF — พร้อมแสดงวิธี **adjust PDF page size**, **customize PDF page size**, และ **increase JVM heap** สำหรับการวาดที่มีขนาดใหญ่ เมื่อเสร็จสิ้นคุณจะได้รูปแบบโค้ดที่นำกลับมาใช้ใหม่ได้ ซึ่งสามารถฝังลงในเครื่องมือเดสก์ท็อป, เว็บเซอร์วิส, หรือกระบวนการประมวลผลแบบแบตช์
+หากคุณต้องการ **create PDF from DXF** ในแอปพลิเคชัน Java, Aspose.CAD for Java ให้โซลูชันที่เป็นระบบและมีคุณภาพสูง ไม่ว่าคุณจะกำลังสร้างตัวดู CAD, สร้างรายงาน, หรือทำงานอัตโนมัติของเอกสาร, การแปลง **CAD drawing to PDF** เป็นความต้องการที่พบบ่อย ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด—ตั้งแต่การโหลดไฟล์ DXF ไปจนถึงการส่งออกเป็น PDF—พร้อมแสดงวิธี **adjust PDF page size**, **customize PDF page size**, และ **increase JVM heap** สำหรับการวาดที่ใหญ่ขึ้น เมื่อเสร็จสิ้นคุณจะมีรูปแบบโค้ดที่นำกลับมาใช้ใหม่ได้ซึ่งสามารถฝังในเครื่องมือเดสก์ท็อป, บริการเว็บ, หรือกระบวนการประมวลผลแบบแบตช์
 
-## คำตอบด่วน
-- **What library does this use?** Aspose.CAD for Java, API แบบ pure‑Java ที่ไม่มีการพึ่งพา native  
-- **Primary goal?** สร้าง PDF จากการวาด DXF พร้อมคงรักษาน้ำหนักเส้น, สี, และเลเยอร์  
-- **Key prerequisite?** สภาพแวดล้อมการพัฒนา Java 8+ และไฟล์ JAR ของ Aspose.CAD  
-- **Typical conversion time?** โดยปกติใช้เวลาน้อยกว่า 200 ms ต่อหน้าบน CPU สมัยใหม่ (ขึ้นอยู่กับความซับซ้อนของการวาด)  
-- **Can I customize page size?** ใช่ – ตั้งค่า `pageWidth` และ `pageHeight` ใน `CadRasterizationOptions` ก่อนการส่งออก  
+## คำตอบสั้น
+
+- **ไลบรารีที่ใช้คืออะไร?** Aspose.CAD for Java, API แบบ pure‑Java ที่ไม่มีการพึ่งพา native.  
+- **เป้าหมายหลัก?** สร้าง PDF จากการวาด DXF พร้อมคงรักษาน้ำหนักเส้น, สี, และเลเยอร์.  
+- **ข้อกำหนดเบื้องต้น?** สภาพแวดล้อมการพัฒนา Java 8+ และไฟล์ JAR ของ Aspose.CAD.  
+- **เวลาแปลงโดยทั่วไป?** โดยทั่วไปน้อยกว่า 200 ms ต่อหน้า บน CPU สมัยใหม่ (ขึ้นอยู่กับความซับซ้อนของการวาด).  
+- **ฉันสามารถปรับขนาดหน้าได้หรือไม่?** ได้ – ตั้งค่า `pageWidth` และ `pageHeight` ใน `CadRasterizationOptions` ก่อนการส่งออก.  
 
 ## อะไรคือ “create pdf from dxf”?
 
-**Create pdf from dxf** คือกระบวนการนำไฟล์ DXF (Drawing Exchange Format) ซึ่งเป็นรูปแบบเวกเตอร์ที่ใช้กันอย่างแพร่หลายสำหรับข้อมูล CAD มาสร้างเป็นเอกสาร PDF. PDF ให้ความสามารถในการดู, พิมพ์, และเก็บถาวรอย่างทั่วถึง ทำให้เหมาะสำหรับการแชร์การวาด CAD กับผู้มีส่วนได้ส่วนเสียที่ไม่มีตัวดู CAD แบบเนทีฟ
+การสร้าง PDF จาก DXF หมายถึงการนำการวาด CAD ที่จัดเก็บในรูปแบบ Drawing Exchange Format (DXF) แล้วเรนเดอร์เป็นไฟล์ Portable Document Format (PDF) ที่สามารถดูได้บนอุปกรณ์ใดก็ได้โดยไม่ต้องใช้ซอฟต์แวร์ CAD พิเศษ การแปลงนี้คงรักษาน้ำหนักเส้น, เลเยอร์, และสี, สร้างการแสดงผลที่ตรงกับต้นฉบับและพร้อมพิมพ์
+
+กระบวนการ **create pdf from dxf** มีความสำคัญเมื่อคุณต้องการแชร์แผนผังวิศวกรรมกับผู้มีส่วนได้ส่วนเสียที่ไม่มีเครื่องมือ CAD ติดตั้ง
 
 ## ทำไมต้องใช้ Aspose.CAD for Java เพื่อแปลง dxf เป็น pdf?
 
-โหลดไฟล์ DXF ของคุณและเรียก `save` – นั่นคือการแปลงทั้งหมดในสองบรรทัด Aspose.CAD for Java ให้การแปลงแบบ pure‑Java **no‑external‑dependency**, การเรนเดอร์ **high‑fidelity rendering** ของน้ำหนักเส้น, สี, และเลเยอร์, และการควบคุม rasterization **fine‑grained rasterization controls** เช่น DPI, สีพื้นหลัง, และขนาดหน้า. ไลบรารีนี้รองรับ **over 150 CAD formats** และสามารถประมวลผลการวาดขนาดใหญ่โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ, ซึ่งทำให้ประสิทธิภาพคาดเดาได้สำหรับทั้งสเก็ตช์เล็กและแผนผังวิศวกรรมขนาดใหญ่
+Aspose.CAD for Java มีเอนจินแบบ pure‑Java ที่ไม่มีการพึ่งพา native ซึ่งแปลง DXF เป็น PDF ด้วยความแม่นยำระดับพิกเซล, รองรับรูปแบบ CAD มากกว่า 150 รูปแบบ, และให้คุณควบคุม DPI, ขนาดหน้า, และสีพื้นหลังได้ มันทำงานบน JVM ใดก็ได้, ประมวลผลการวาดหลายร้อยหน้าโดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ, และให้เวลาการแปลงน้อยกว่า 200 ms ต่อหน้า บนฮาร์ดแวร์ทั่วไป
+
+ไลบรารีนี้สามารถจัดการการวาดขนาดถึง 500 MB พร้อมรักษาการใช้ heap ต่ำกว่า 2 GB เมื่อคุณเพิ่ม heap ของ JVM (`-Xmx2g`), ทำให้เหมาะสำหรับการแปลงแบบแบตช์ระดับองค์กร
 
 ## ข้อกำหนดเบื้องต้น
 
-- ความรู้พื้นฐานในการเขียนโปรแกรม Java.  
-- ไลบรารี Aspose.CAD for Java ติดตั้งแล้ว. หากยังไม่ได้, คุณสามารถดาวน์โหลดได้ [ที่นี่](https://releases.aspose.com/cad/java/).  
-- คุณยังสามารถสำรวจผลิตภัณฑ์ Aspose อื่น ๆ [ที่นี่](https://releases.aspose.com/).  
+ก่อนเริ่มทำงาน, โปรดตรวจสอบว่าคุณมี:
+
+- ความรู้พื้นฐานของการเขียนโปรแกรม Java.  
+- ไลบรารี Aspose.CAD for Java ติดตั้งแล้ว หากยังไม่ได้คุณสามารถดาวน์โหลดไลบรารี Aspose.CAD for Java จากหน้าปล่อยอย่างเป็นทางการ [Aspose.CAD for Java releases](https://releases.aspose.com/cad/java/).  
+- คุณยังสามารถสำรวจผลิตภัณฑ์ Aspose อื่น ๆ ได้ที่ [Aspose releases](https://releases.aspose.com/).  
 - ไฟล์การวาด DXF สำหรับการทดสอบ.  
 
-## นำเข้า Namespaces
+## นำเข้า namespace
 
-แพ็กเกจ `com.aspose.cad` มีคลาสทั้งหมดที่คุณต้องการใช้.  
-คลาส `java.awt.Color` ใช้สำหรับการกำหนดค่าพื้นหลัง‑color.
+แพคเกจ `com.aspose.cad` มีคลาสทั้งหมดที่คุณต้องการใช้.  
+`java.awt.Color` ใช้สำหรับการกำหนดค่าสีพื้นหลัง.
 
 ```java
 import com.aspose.cad.Color;
@@ -111,28 +131,28 @@ import com.aspose.cad.imageoptions.PdfOptions;
 
 ## วิธีสร้าง PDF จาก DXF ด้วย Aspose.CAD?
 
-โหลดไฟล์ DXF, กำหนดค่าการ rasterization, และบันทึกเป็น PDF – กระบวนการทั้งหมดครอบคลุมในห้าขั้นตอนสั้น ๆ ด้านล่างแต่ละขั้นตอนคุณจะพบคำอธิบายสั้น ๆ และจากนั้นเป็นตำแหน่งที่เก็บโค้ดต้นฉบับ. สิ่งนี้ทำให้การแทนที่ตำแหน่งโค้ดด้วยการดำเนินการของคุณเองทำได้ง่าย
+โหลด DXF, กำหนดค่าการเรสเตอร์ไลซ์, และบันทึกเป็น PDF – กระบวนการทั้งหมดถูกสรุปในห้าขั้นตอนสั้น ๆ ด้านล่างแต่ละขั้นตอนคุณจะพบคำอธิบายสั้น ๆ และจากนั้นเป็นตำแหน่งที่เก็บโค้ดต้นฉบับ ซึ่งทำให้การแทนที่ตำแหน่งเหล่านี้ด้วยการทำงานของคุณเองเป็นเรื่องง่าย.
 
 ### ขั้นตอนที่ 1: ตั้งค่าไดเรกทอรีทรัพยากร
 
-กำหนดเส้นทางไปยังโฟลเดอร์ที่เก็บไฟล์ DXF ของคุณ. นี้ทำให้วัตถุ `File` สามารถค้นหาการวาดต้นฉบับได้อย่างถูกต้อง.
+กำหนดเส้นทางไปยังโฟลเดอร์ที่เก็บไฟล์ DXF ของคุณ เพื่อให้แน่ใจว่าอ็อบเจกต์ `File` สามารถค้นหาการวาดต้นฉบับได้อย่างถูกต้อง.
 
 ```java
 String dataDir = "Your Document Directory" + "DXFDrawings/";
 ```
 
-### ขั้นตอนที่ 2: โหลดไฟล์ DXF
+### ขั้นตอนที่ 2: โหลดไฟล์ dxf
 
-`CadImage` คือคลาสของ Aspose.CAD ที่แสดงการวาด CAD และให้เมธอดเพื่อเข้าถึงเอนทิตีต่าง ๆ.
+`CadImage` เป็นคลาสของ Aspose.CAD ที่แทนการวาด CAD และให้เมธอดเพื่อเข้าถึงเอนทิตีต่าง ๆ.
 
 ```java
 String srcFile = dataDir + "conic_pyramid.dxf";
 Image image = Image.load(srcFile);
 ```
 
-### ขั้นตอนที่ 3: กำหนดค่าตัวเลือก Rasterization
+### ขั้นตอนที่ 3: กำหนดค่าตัวเลือกการเรสเตอร์ไลซ์
 
-`CadRasterizationOptions` กำหนดวิธีที่ข้อมูลเวกเตอร์จะถูก rasterized เป็นหน้าบิทแมปก่อนการสร้าง PDF.
+`CadRasterizationOptions` กำหนดว่าข้อมูลเวกเตอร์จะถูกเรสเตอร์ไลซ์เป็นหน้าบิตแมปอย่างไรก่อนการสร้าง PDF.
 
 ```java
 CadRasterizationOptions rasterizationOptions = new CadRasterizationOptions();
@@ -143,68 +163,69 @@ rasterizationOptions.setPageHeight(1600);
 
 ### ขั้นตอนที่ 4: สร้างตัวเลือก PDF
 
-`PdfOptions` เก็บการตั้งค่าเฉพาะของ PDF และเชื่อมต่อตัวเลือก rasterization กับผลลัพธ์ PDF สุดท้าย.
+`PdfOptions` เก็บการตั้งค่าที่เฉพาะสำหรับ PDF และเชื่อมต่อตัวเลือกการเรสเตอร์ไลซ์กับผลลัพธ์ PDF สุดท้าย.
 
 ```java
 PdfOptions pdfOptions = new PdfOptions();
 pdfOptions.setVectorRasterizationOptions(rasterizationOptions);
 ```
 
-### ขั้นตอนที่ 5: ส่งออก DXF เป็น PDF
+### ขั้นตอนที่ 5: ส่งออก dxf เป็น pdf
 
-เรียกเมธอด `save` บนอินสแตนซ์ `CadImage`, ส่งชื่อไฟล์เป้าหมายและ `PdfOptions`. การเรียกครั้งเดียวนี้จะเขียน PDF ที่สอดคล้องเต็มรูปแบบซึ่งเคารพการตั้งค่า rasterization ทั้งหมดที่คุณกำหนดไว้ก่อนหน้า.
+เรียกเมธอด `save` บนอินสแตนซ์ `CadImage` โดยส่งชื่อไฟล์เป้าหมายและ `PdfOptions` การเรียกเดียวนี้จะเขียน PDF ที่สอดคล้องเต็มรูปแบบและเคารพการตั้งค่าการเรสเตอร์ไลซ์ทั้งหมดที่คุณกำหนดไว้ก่อนหน้า.
 
 ```java
 image.save(dataDir + "conic_pyramid_out_.pdf", pdfOptions);
 ```
 
-ในขณะนี้คุณได้เรนเดอร์ไฟล์ DXF เป็น PDF อย่างสำเร็จโดยใช้ Aspose.CAD for Java!
+ในขั้นตอนนี้คุณได้เรนเดอร์ไฟล์ DXF เป็น PDF ด้วย Aspose.CAD for Java อย่างสำเร็จ!
 
 ## กรณีการใช้งานทั่วไป
 
-- **Automated reporting** – สร้างแคตาล็อก PDF ของแผนผังวิศวกรรมแบบอัตโนมัติในขณะทำงาน.  
+- **Automated reporting** – สร้างแคตาล็อก PDF ของแผนผังวิศวกรรมแบบเรียลไทม์.  
 - **Web services** – เปิดเผย endpoint REST ที่รับการอัปโหลด DXF และส่งคืนสตรีม PDF.  
-- **Batch processing** – แปลงคลังไฟล์ DXF เก่าเป็น PDF สำหรับการเก็บถาวรตามมาตรฐาน, มักประมวลผลหลายสิบไฟล์ต่อหนึ่งนาทีบนเซิร์ฟเวอร์มาตรฐาน.
+- **Batch processing** – แปลงคลังไฟล์ DXF เก่าเป็น PDF เพื่อการเก็บรักษาตามมาตรฐาน, มักประมวลผลหลายสิบไฟล์ต่อหนึ่งนาทีบนเซิร์ฟเวอร์มาตรฐาน.  
 
 ## ปัญหาทั่วไปและวิธีแก้
 
 | ปัญหา | สาเหตุ | วิธีแก้ |
 |-------|--------|-----|
-| **Blank PDF output** | ตัวเลือก rasterization ไม่ได้ตั้งค่า หรือสีพื้นหลังเป็นแบบโปร่งใส | ตรวจสอบให้แน่ใจว่าได้ใช้ `setBackgroundColor(Color.getWhite())` |
+| **Blank PDF output** | ไม่ได้ตั้งค่าตัวเลือกการเรสเตอร์ไลซ์หรือสีพื้นหลังเป็นแบบโปร่งใส | ตรวจสอบว่าได้เรียกใช้ `setBackgroundColor(Color.getWhite())` |
 | **Incorrect page dimensions** | ค่าความกว้าง/สูงของหน้าเล็กหรือใหญ่เกินไป | ปรับ `setPageWidth` และ `setPageHeight` ให้ตรงกับขนาด PDF ที่ต้องการ |
-| **OutOfMemoryError on large DXF** | การวาดขนาดใหญ่ใช้ heap มากเกินไประหว่าง rasterization | **Increase JVM heap** (`-Xmx2g` หรือสูงกว่า) หรือแยกการวาดเป็นส่วนย่อย |
+| **OutOfMemoryError on large DXF** | การวาดขนาดใหญ่ใช้ heap มากเกินไประหว่างการเรสเตอร์ไลซ์ | **Increase JVM heap** (`-Xmx2g` หรือสูงกว่า) หรือแยกการวาดเป็นส่วนย่อย |
 | **Text appears fuzzy** | DPI เริ่มต้นต่ำ | ตั้งค่า `rasterizationOptions.setResolution(300)` เพื่อเพิ่มความคมชัด |
-| **Missing layers** | การตั้งค่าการมองเห็นเลเยอร์ใน DXF ต้นฉบับ | ตรวจสอบว่าเลเยอร์ไม่ได้ถูกซ่อนในไฟล์ต้นฉบับ |
+| **Missing layers** | การตั้งค่าการมองเห็นของเลเยอร์ใน DXF ต้นฉบับ | ตรวจสอบว่าเลเยอร์ไม่ได้ถูกซ่อนในไฟล์ต้นฉบับ |
 
 ## คำถามที่พบบ่อย
 
 **Q: Aspose.CAD for Java รองรับเวอร์ชัน DXF ทั้งหมดหรือไม่?**  
-A: Aspose.CAD for Java รองรับช่วงเวอร์ชัน DXF ที่กว้าง ทำให้เข้ากันได้กับไฟล์ส่วนใหญ่ที่คุณจะเจอ.
+A: Aspose.CAD for Java รองรับช่วงเวอร์ชัน DXF อย่างกว้างขวาง เพื่อให้เข้ากันได้กับไฟล์ส่วนใหญ่ที่คุณจะเจอ.
 
 **Q: ฉันสามารถปรับแต่งผลลัพธ์ PDF เพิ่มเติมได้หรือไม่?**  
-A: ใช่, คุณสามารถปรับผลลัพธ์โดยการปรับตัวเลือก rasterization (ความลึกสี, น้ำหนักเส้น, DPI, สีพื้นหลัง, **customize pdf page size**, ฯลฯ) เพื่อให้ตรงกับความต้องการด้านภาพเฉพาะ
+A: ได้, คุณสามารถปรับผลลัพธ์โดยการปรับตัวเลือกการเรสเตอร์ไลซ์ (ความลึกสี, น้ำหนักเส้น, DPI, สีพื้นหลัง, **customize pdf page size**, เป็นต้น) เพื่อให้ตรงกับความต้องการด้านภาพที่เฉพาะเจาะจง.
 
-**Q: มีเวอร์ชันทดลองให้ใช้หรือไม่?**  
-A: มี, คุณสามารถสำรวจความสามารถของ Aspose.CAD for Java โดยดาวน์โหลดเวอร์ชันทดลองฟรี [ที่นี่](https://releases.aspose.com/).
+**Q: มีเวอร์ชันทดลองหรือไม่?**  
+A: ใช่, คุณสามารถสำรวจความสามารถของ Aspose.CAD for Java โดยดาวน์โหลดเวอร์ชันทดลองฟรีจากหน้าปล่อย Aspose.CAD [Aspose.CAD releases](https://releases.aspose.com/).
 
 **Q: ฉันจะขอรับการสนับสนุนสำหรับ Aspose.CAD for Java ได้อย่างไร?**  
 A: เยี่ยมชม [Aspose.CAD forum](https://forum.aspose.com/c/cad/19) เพื่อขอความช่วยเหลือและเชื่อมต่อกับชุมชน.
 
 **Q: ฉันต้องการใบอนุญาตชั่วคราวสำหรับการทดสอบหรือไม่?**  
-A: ใช่, คุณสามารถรับใบอนุญาตชั่วคราว [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อการทดสอบ.
+A: ใช่, คุณสามารถรับใบอนุญาตชั่วคราวจากหน้าใบอนุญาตชั่วคราวของ Aspose [Aspose temporary license](https://purchase.aspose.com/temporary-license/).
 
-**อัปเดตล่าสุด:** 2026-06-29  
+**อัปเดตล่าสุด:** 2026-12-19  
 **ทดสอบด้วย:** Aspose.CAD for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ตั้งค่าขนาดหน้า PDF – แปลง CAD เป็น PDF (Java)](/cad/java/advanced-cad-features/set-canvas-size-and-mode/)
 - [สร้าง PDF จาก DXF: ส่งออกเลเยอร์ด้วย Aspose.CAD for Java](/cad/java/additional-features/export-specific-layer-to-pdf/)
-- [สร้าง PDF จาก Layout DXF เป็น PDF ด้วย Aspose.CAD for Java](/cad/java/additional-features/export-specific-layout-to-pdf/)
+- [สร้าง pdf จาก dxf Layout เป็น PDF ด้วย Aspose.CAD for Java](/cad/java/additional-features/export-specific-layout-to-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

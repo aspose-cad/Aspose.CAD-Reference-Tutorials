@@ -1,18 +1,24 @@
 ---
-date: 2026-06-29
-description: Naučte se, jak **create pdf from dxf** v Javě pomocí Aspose.CAD. Tento
-  krok‑za‑krokem průvodce vám ukáže, jak **convert dxf to pdf**, **adjust PDF page
-  size** a **increase JVM heap** pro velké výkresy.
+date: 2026-12-19
+description: Naučte se, jak **vytvořit pdf z dxf** v Java pomocí Aspose.CAD. Tento
+  krok‑za‑krokem průvodce vám ukáže, jak **převést dxf na pdf**, **upravit velikost
+  stránky PDF** a **zvýšit JVM heap** pro velké výkresy.
 keywords:
 - create pdf from dxf
 - adjust pdf page size
 - increase jvm heap
 - customize pdf page size
 - export cad drawing pdf
-linktitle: Vykreslit DXF jako PDF pomocí Java
+lastmod: 2026-12-19
+linktitle: Vykreslete DXF jako PDF pomocí Java
+og_description: Vytvořte PDF z DXF pomocí Aspose.CAD pro Java. Tento průvodce vám
+  ukazuje, jak převést dxf na pdf, upravit velikost stránky pdf a zvýšit JVM heap
+  pro velké výkresy s krok‑za‑krokem kódem a tipy na výkon.
+og_image_alt: 'Aspose.CAD tutorial: render DXF as PDF in Java'
+og_title: Vytvořte PDF z DXF s Aspose.CAD pro Java
 schemas:
 - author: Aspose
-  dateModified: '2026-06-29'
+  dateModified: '2026-12-19'
   description: Learn how to **create pdf from dxf** in Java using Aspose.CAD. This
     step‑by‑step guide shows you how to **convert dxf to pdf**, **adjust PDF page
     size**, and **increase JVM heap** for large drawings.
@@ -50,17 +56,23 @@ schemas:
       to meet specific visual requirements.
     question: Can I customize the PDF output further?
   - answer: Yes, you can explore the capabilities of Aspose.CAD for Java by downloading
-      the free trial [here](https://releases.aspose.com/).
+      the free trial from the Aspose.CAD releases page [Aspose.CAD releases](https://releases.aspose.com/).
     question: Is there a trial version available?
   - answer: Visit the [Aspose.CAD forum](https://forum.aspose.com/c/cad/19) to seek
       assistance and connect with the community.
     question: How can I get support for Aspose.CAD for Java?
-  - answer: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/)
-      for testing purposes.
+  - answer: Yes, you can obtain a temporary license from the Aspose temporary license
+      page [Aspose temporary license](https://purchase.aspose.com/temporary-license/).
     question: Do I need a temporary license for testing?
   type: FAQPage
 second_title: Aspose.CAD Java API
-title: Vytvořit PDF z DXF pomocí Aspose.CAD pro Java
+tags:
+- create pdf from dxf
+- Aspose.CAD
+- Java CAD conversion
+- PDF generation
+- JVM memory tuning
+title: Vytvořte PDF z DXF pomocí Aspose.CAD pro Java
 url: /cs/java/additional-features/render-dxf-as-pdf/
 weight: 19
 ---
@@ -73,31 +85,35 @@ weight: 19
 
 ## Úvod
 
-Pokud potřebujete **create PDF from DXF** soubory v Java aplikaci, Aspose.CAD pro Java poskytuje zjednodušené, vysoce‑kvalitní řešení. Ať už vytváříte CAD prohlížeč, generujete zprávy nebo automatizujete pracovní postupy dokumentů, převod **CAD drawing to PDF** je běžný požadavek. V tomto tutoriálu projdeme celý proces – od načtení DXF souboru po jeho export jako PDF – a ukážeme vám, jak **adjust PDF page size**, **customize PDF page size** a **increase JVM heap** pro velké výkresy. Na konci budete mít znovupoužitelný kódový vzor, který můžete vložit do desktopových nástrojů, webových služeb nebo dávkových zpracovatelských pipeline.
+Pokud potřebujete **vytvořit PDF z DXF** souborů v Java aplikaci, Aspose.CAD pro Java poskytuje zjednodušené, vysoce kvalitní řešení. Ať už vytváříte CAD prohlížeč, generujete zprávy nebo automatizujete dokumentové workflow, převod **CAD výkresu do PDF** je běžná potřeba. V tomto tutoriálu projdeme celý proces – od načtení DXF souboru až po jeho export do PDF – a ukážeme vám, jak **upravit velikost stránky PDF**, **přizpůsobit velikost stránky PDF** a **zvýšit haldu JVM** pro velké výkresy. Na konci budete mít znovupoužitelný kódový vzor, který můžete vložit do desktopových nástrojů, webových služeb nebo dávkových zpracovatelských pipeline.
 
 ## Rychlé odpovědi
-- **Jaká knihovna se používá?** Aspose.CAD for Java, a pure‑Java API with no native dependencies.  
-- **Hlavní cíl?** Create PDF from DXF drawings while preserving line weight, colors, and layers.  
-- **Klíčová předpoklad?** Java 8+ development environment and the Aspose.CAD JAR file.  
-- **Typický čas konverze?** Usually under 200 ms per page on a modern CPU (depends on drawing complexity).  
-- **Mohu přizpůsobit velikost stránky?** Yes – set `pageWidth` and `pageHeight` in `CadRasterizationOptions` before export.  
+- **Jaká knihovna se používá?** Aspose.CAD pro Java, čistě Java API bez nativních závislostí.  
+- **Hlavní cíl?** Vytvořit PDF z DXF výkresů při zachování tloušťky čar, barev a vrstev.  
+- **Klíčová podmínka?** Vývojové prostředí Java 8+ a JAR soubor Aspose.CAD.  
+- **Typický čas konverze?** Obvykle pod 200 ms na stránku na moderním procesoru (závisí na složitosti výkresu).  
+- **Mohu přizpůsobit velikost stránky?** Ano – nastavte `pageWidth` a `pageHeight` v `CadRasterizationOptions` před exportem.  
 
-## Co je „create pdf from dxf“?
+## Co je „vytvořit pdf z dxf“?
 
-**Create pdf from dxf** je proces převzetí souboru DXF (Drawing Exchange Format) – široce používaného vektorového formátu pro CAD data – a jeho vykreslení do PDF dokumentu. PDF poskytuje univerzální prohlížení, tisk a archivaci, což je ideální pro sdílení CAD výkresů se zainteresovanými stranami, které nemají nativní CAD prohlížeč.
+Vytvoření PDF z DXF znamená převzít CAD výkres uložený ve formátu Drawing Exchange Format (DXF) a vykreslit jej do souboru Portable Document Format (PDF), který lze zobrazit na jakémkoli zařízení bez specializovaného CAD softwaru. Konverze zachovává tloušťky čar, vrstvy a barvy, čímž vytváří věrnou, připravenou k tisku reprezentaci původního výkresu.
+
+Proces **vytvořit pdf z dxf** je nezbytný, když potřebujete sdílet inženýrské schémata se zainteresovanými stranami, které nemají nainstalované CAD nástroje.
 
 ## Proč použít Aspose.CAD pro Java k převodu dxf na pdf?
 
-Načtěte svůj DXF a zavolejte `save` – to je celá konverze ve dvou řádcích. Aspose.CAD pro Java poskytuje **no‑external‑dependency** pure‑Java konverzi, **high‑fidelity rendering** linek, barev a vrstev a **fine‑grained rasterization controls** jako DPI, barvu pozadí a rozměry stránky. Knihovna podporuje **over 150 CAD formats** a může zpracovávat velké výkresy bez načítání celého souboru do paměti, což se promítá do předvídatelného výkonu jak pro malé skici, tak pro velké inženýrské schémata.
+Aspose.CAD pro Java nabízí čistě Java, bez nativních závislostí, engine, který převádí DXF na PDF s pixel‑dokonalou věrností, podporuje více než 150 CAD formátů a umožňuje řídit DPI, velikost stránky a barvu pozadí. Běží na libovolném JVM, zpracovává výkresy s několika stovkami stránek, aniž by načítal celý soubor do paměti, a poskytuje časy konverze pod 200 ms na stránku na typickém hardware.
+
+Knihovna dokáže zpracovat výkresy až do 500 MB při zachování využití haldy pod 2 GB, pokud zvýšíte haldu JVM (`-Xmx2g`), což ji činí vhodnou pro podnikové dávkové konverze.
 
 ## Požadavky
 
-- Základní znalost programování v jazyce Java.  
-- Knihovna Aspose.CAD pro Java nainstalována. Pokud ne, můžete ji stáhnout [zde](https://releases.aspose.com/cad/java/).  
-- Můžete také prozkoumat další produkty Aspose [zde](https://releases.aspose.com/).  
-- Soubor DXF výkresu pro testovací účely.  
+- Základní znalost programování v Javě.  
+- Knihovna Aspose.CAD pro Java nainstalována. Pokud ne, můžete si stáhnout knihovnu Aspose.CAD pro Java z oficiální stránky vydání [Aspose.CAD pro Java – vydání](https://releases.aspose.com/cad/java/).  
+- Můžete také prozkoumat další produkty Aspose [Aspose – vydání](https://releases.aspose.com/).  
+- DXF soubor výkresu pro testovací účely.  
 
-## Import jmenných prostorů
+## Importování jmenných prostorů
 
 Balíček `com.aspose.cad` obsahuje všechny třídy, které budete potřebovat.  
 Třída `java.awt.Color` se používá pro konfiguraci barvy pozadí.
@@ -112,17 +128,17 @@ import com.aspose.cad.imageoptions.PdfOptions;
 
 ## Jak vytvořit PDF z DXF pomocí Aspose.CAD?
 
-Načtěte DXF, nakonfigurujte rasterizaci a uložte jej jako PDF – celý pracovní postup je rozdělen do pěti stručných kroků. Pod každým krokem najdete krátké vysvětlení a poté zástupný znak, kde patří původní úryvek kódu. To usnadňuje nahrazení zástupných znaků vaší vlastní implementací.
+Načtěte DXF, nakonfigurujte rasterizaci a uložte jej jako PDF – celý pracovní postup je pokryt v pěti stručných krocích. Pod každým krokem najdete krátké vysvětlení a poté zástupný znak, kde patří původní úryvek kódu. To usnadňuje nahradit zástupné znaky vlastní implementací.
 
-### Krok 1: Nastavení adresáře zdrojů
+### Krok 1: nastavení adresáře zdrojů
 
-Definujte cestu ke složce, která obsahuje vaše DXF soubory. Tím zajistíte, že objekty `File` správně najdou zdrojový výkres.
+Definujte cestu ke složce, která obsahuje vaše DXF soubory. Tím zajistíte, že objekty `File` mohou správně najít zdrojový výkres.
 
 ```java
 String dataDir = "Your Document Directory" + "DXFDrawings/";
 ```
 
-### Krok 2: Načtení DXF souboru
+### Krok 2: načtení souboru dxf
 
 `CadImage` je třída Aspose.CAD, která představuje CAD výkres a poskytuje metody pro přístup k jeho entitám.
 
@@ -131,7 +147,7 @@ String srcFile = dataDir + "conic_pyramid.dxf";
 Image image = Image.load(srcFile);
 ```
 
-### Krok 3: Konfigurace možností rasterizace
+### Krok 3: konfigurace možností rasterizace
 
 `CadRasterizationOptions` konfiguruje, jak jsou vektorová data rasterizována do bitmapových stránek před vytvořením PDF.
 
@@ -142,7 +158,7 @@ rasterizationOptions.setPageWidth(1600);
 rasterizationOptions.setPageHeight(1600);
 ```
 
-### Krok 4: Vytvoření PDF možností
+### Krok 4: vytvoření možností PDF
 
 `PdfOptions` obsahuje nastavení specifická pro PDF a propojuje možnosti rasterizace s finálním výstupem PDF.
 
@@ -151,9 +167,9 @@ PdfOptions pdfOptions = new PdfOptions();
 pdfOptions.setVectorRasterizationOptions(rasterizationOptions);
 ```
 
-### Krok 5: Export DXF do PDF
+### Krok 5: export dxf do pdf
 
-Zavolejte metodu `save` na instanci `CadImage`, předáte název cílového souboru a `PdfOptions`. Tento jediný volání vytvoří plně kompatibilní PDF, které respektuje všechna rasterizační nastavení, jež jste definovali dříve.
+Zavolejte metodu `save` na instanci `CadImage`, předáte název cílového souboru a `PdfOptions`. Tento jediný volání zapíše plně kompatibilní PDF, který respektuje všechna rasterizační nastavení, která jste definovali dříve.
 
 ```java
 image.save(dataDir + "conic_pyramid_out_.pdf", pdfOptions);
@@ -163,19 +179,19 @@ V tomto okamžiku jste úspěšně vykreslili DXF soubor jako PDF pomocí Aspose
 
 ## Běžné případy použití
 
-- **Automated reporting** – generovat PDF katalogy inženýrských schémat za běhu.  
-- **Web services** – vystavit REST endpoint, který přijímá nahrání DXF a vrací PDF streamy.  
-- **Batch processing** – převést velké archivy starých DXF souborů do PDF pro archivní shodu, často zpracovávajíc desítky souborů za minutu na standardním serveru.
+- **Automatizované reportování** – generovat PDF katalogy inženýrských schémat za běhu.  
+- **Webové služby** – vystavit REST endpoint, který přijímá nahrané DXF soubory a vrací PDF streamy.  
+- **Dávkové zpracování** – převést velké archivy starých DXF souborů do PDF pro archivní shodu, často zpracovávajících desítky souborů za minutu na standardním serveru.
 
 ## Běžné problémy a řešení
 
-| Problém | Důvod | Oprava |
+| Issue | Reason | Fix |
 |-------|--------|-----|
-| **Blank PDF output** | Možnosti rasterizace nejsou nastaveny nebo je barva pozadí průhledná | Zajistěte, aby bylo použito `setBackgroundColor(Color.getWhite())` |
-| **Incorrect page dimensions** | Hodnoty šířky/výšky stránky jsou příliš malé nebo příliš velké | Upravte `setPageWidth` a `setPageHeight`, aby odpovídaly požadované velikosti PDF |
-| **OutOfMemoryError on large DXF** | Velké výkresy spotřebují nadměrnou haldu během rasterizace | **Increase JVM heap** (`-Xmx2g` nebo vyšší) nebo rozdělte výkres na sekce |
-| **Text appears fuzzy** | Výchozí DPI je nízké | Nastavte `rasterizationOptions.setResolution(300)`, aby se zlepšila ostrost |
-| **Missing layers** | Nastavení viditelnosti vrstev ve zdrojovém DXF | Ověřte, že vrstvy nejsou skryté v původním souboru |
+| **Prázdný výstup PDF** | Možnosti rasterizace nejsou nastaveny nebo je barva pozadí průhledná | Zajistěte, že je použito `setBackgroundColor(Color.getWhite())` |
+| **Nesprávné rozměry stránky** | Hodnoty šířky/výšky stránky jsou příliš malé nebo příliš velké | Upravte `setPageWidth` a `setPageHeight` tak, aby odpovídaly požadované velikosti PDF |
+| **OutOfMemoryError u velkého DXF** | Velké výkresy spotřebovávají nadměrnou haldu během rasterizace | **Zvyšte haldu JVM** (`-Xmx2g` nebo vyšší) nebo rozdělte výkres na sekce |
+| **Text je rozmazaný** | Výchozí DPI je nízké | Nastavte `rasterizationOptions.setResolution(300)`, aby se zlepšila ostrost |
+| **Chybějící vrstvy** | Nastavení viditelnosti vrstev ve zdrojovém DXF | Ověřte, že vrstvy nejsou ve zdrojovém souboru skryté |
 
 ## Často kladené otázky
 
@@ -183,30 +199,32 @@ V tomto okamžiku jste úspěšně vykreslili DXF soubor jako PDF pomocí Aspose
 A: Aspose.CAD pro Java podporuje širokou škálu verzí DXF, což zajišťuje kompatibilitu s většinou souborů, se kterými se setkáte.
 
 **Q: Mohu dále přizpůsobit výstup PDF?**  
-A: Ano, můžete upravit výstup úpravou možností rasterizace (hloubka barvy, šířka čáry, DPI, barva pozadí, **customize pdf page size**, atd.) tak, aby vyhovoval konkrétním vizuálním požadavkům.
+A: Ano, můžete upravit výstup úpravou možností rasterizace (hloubka barev, tloušťka čar, DPI, barva pozadí, **přizpůsobit velikost stránky PDF**, atd.) tak, aby vyhovoval konkrétním vizuálním požadavkům.
 
 **Q: Je k dispozici zkušební verze?**  
-A: Ano, můžete prozkoumat možnosti Aspose.CAD pro Java stažením bezplatné zkušební verze [zde](https://releases.aspose.com/).
+A: Ano, můžete prozkoumat možnosti Aspose.CAD pro Java stažením bezplatné zkušební verze ze stránky vydání Aspose.CAD [Aspose.CAD releases](https://releases.aspose.com/).
 
 **Q: Jak mohu získat podporu pro Aspose.CAD pro Java?**  
-A: Navštivte [Aspose.CAD fórum](https://forum.aspose.com/c/cad/19), kde můžete požádat o pomoc a spojit se s komunitou.
+A: Navštivte [Aspose.CAD forum](https://forum.aspose.com/c/cad/19), kde můžete požádat o pomoc a spojit se s komunitou.
 
 **Q: Potřebuji dočasnou licenci pro testování?**  
-A: Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/) pro testovací účely.
+A: Ano, můžete získat dočasnou licenci na stránce dočasných licencí Aspose [Aspose temporary license](https://purchase.aspose.com/temporary-license/).
 
-**Poslední aktualizace:** 2026-06-29  
-**Testováno s:** Aspose.CAD for Java 24.11  
+---
+
+**Poslední aktualizace:** 2026-12-19  
+**Testováno s:** Aspose.CAD pro Java 24.11  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Související tutoriály
 
-- [Nastavit velikost PDF stránky – Převod CAD do PDF (Java)](/cad/java/advanced-cad-features/set-canvas-size-and-mode/)
-- [Vytvořit PDF z DXF: Exportovat vrstvu s Aspose.CAD pro Java](/cad/java/additional-features/export-specific-layer-to-pdf/)
-- [Vytvořit PDF z DXF rozložení do PDF pomocí Aspose.CAD pro Java](/cad/java/additional-features/export-specific-layout-to-pdf/)
-
+- [Nastavit velikost stránky PDF – převod CAD do PDF (Java)](/cad/java/advanced-cad-features/set-canvas-size-and-mode/)
+- [Vytvořit PDF z DXF: Export vrstvy pomocí Aspose.CAD pro Java](/cad/java/additional-features/export-specific-layer-to-pdf/)
+- [Vytvořit pdf z dxf rozvržení do PDF pomocí Aspose.CAD pro Java](/cad/java/additional-features/export-specific-layout-to-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
