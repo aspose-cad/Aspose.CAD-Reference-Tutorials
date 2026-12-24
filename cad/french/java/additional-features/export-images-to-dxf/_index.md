@@ -1,23 +1,25 @@
 ---
-date: 2026-08-29
-description: Apprenez à convertir une image en dxf et à exporter des images au format
-  dxf avec Aspose.CAD for Java. Guide étape par étape, FAQ et meilleures pratiques.
+date: 2026-12-24
+description: Apprenez comment convertir une image en dxf et exporter des images au
+  format dxf avec Aspose.CAD for Java. Guide étape par étape, FAQ et meilleures pratiques.
+images:
+- /java/additional-features/export-images-to-dxf/og-image.png
 keywords:
 - convert image to dxf
 - convert raster to dxf
 - java convert image cad
 - export images to dxf
-lastmod: 2026-08-29
+lastmod: 2026-12-24
 linktitle: Exporter des images au format dxf avec Java
-og_description: Convertir une image en dxf avec Aspose.CAD for Java. Ce guide montre
-  la conversion étape par étape, le traitement par lots et la personnalisation des
-  fichiers DXF.
+og_description: Convertir une image en dxf avec Aspose.CAD for Java. Ce guide vous
+  accompagne à travers la conversion par lots, la gestion des polices, la visibilité
+  des lignes et la manipulation du texte, offrant une sortie DXF fiable pour les flux
+  de travail CAD.
 og_image_alt: Developer guide showing Java code to convert images to DXF using Aspose.CAD
-og_title: Convertir une image en dxf – Exporter des images au format DXF avec Aspose.CAD
-  for Java
+og_title: Convertir une image en dxf – exporter DXF avec Aspose.CAD for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-29'
+  dateModified: '2026-12-24'
   description: Learn how to convert image to dxf and export images to dxf using Aspose.CAD
     for Java. Step‑by‑step guide, FAQs and best practices.
   headline: Convert image to dxf - Export images to dxf format using Aspose.CAD for
@@ -73,28 +75,32 @@ weight: 15
 
 ## Introduction
 
-Dans ce tutoriel complet, vous découvrirez comment **convertir une image en dxf** et **exporter des images en dxf** avec Aspose.CAD pour Java. Que vous automatisiez un pipeline de conversion par lots ou que vous deviez ajuster des dessins CAD à la volée, les étapes ci‑dessous vous guideront tout au long du processus — de la configuration de l’environnement à la manipulation des polices, des lignes et du texte dans les fichiers DXF. À la fin de ce guide, vous serez capable de convertir une image en dxf efficacement et de personnaliser les dessins résultants de manière programmatique.
+Dans ce tutoriel complet, vous découvrirez comment **convertir une image en dxf** et **exporter des images en dxf** avec Aspose.CAD pour Java. Que vous automatisiez un pipeline de conversion par lots ou que vous deviez ajuster des dessins CAD à la volée, les étapes ci‑dessous vous guideront à travers l’ensemble du processus — de la configuration de l’environnement à la manipulation des polices, des lignes et du texte dans les fichiers DXF. À la fin de ce guide, vous serez capable de convertir une image en dxf efficacement et de personnaliser les dessins résultants de manière programmatique.
 
 ## Réponses rapides
-- **Quelle bibliothèque gère la conversion ?** Aspose.CAD for Java.  
-- **Puis‑je traiter plusieurs fichiers à la fois ?** Oui – l’exemple parcourt un dossier de fichiers DXF.  
-- **Ai‑je besoin d’une licence pour la production ?** Une licence Aspose.CAD valide (ou temporaire) est requise pour une utilisation non‑évaluation.  
-- **Quelle version de Java est prise en charge ?** Java 8+ (le code utilise les API standard).  
-- **Le résultat est‑il toujours un fichier DXF ?** Oui – chaque opération enregistre un nouveau DXF avec un suffixe (par ex., *_font.dxf*).
 
-## Qu’est‑ce que la conversion d’image en dxf ?
+- **Quelle bibliothèque gère la conversion ?** Aspose.CAD for Java.  
+- **Puis‑je traiter plusieurs fichiers à la fois ?** Yes – the sample loops through a folder of DXF files.  
+- **Ai‑je besoin d’une licence pour la production ?** A valid (or temporary) Aspose.CAD license is required for non‑evaluation use.  
+- **Quelle version de Java est prise en charge ?** Java 8+ (the code uses standard APIs).  
+- **Le résultat est‑il toujours un fichier DXF ?** Yes – each operation saves a new DXF with a suffix (e.g., *_font.dxf*).  
+- **Puis‑je changer les polices par programme ?** Yes – the tutorial shows how to replace the primary font for every style.  
 
-Convertir une image en DXF signifie prendre une source raster ou vectorielle et produire un fichier **DXF (Drawing Exchange Format)** que toute application CAD peut ouvrir. Aspose.CAD abstrait l’analyse de bas niveau, vous permet de charger une image, puis de l’enregistrer en DXF tout en préservant la géométrie et les calques.
+## Qu’est‑ce que convert image to dxf ?
+
+Convertir une image en DXF signifie charger une source raster ou vectorielle et produire un fichier **DXF (Drawing Exchange Format)** que toute application CAD peut ouvrir. **Réponse directe :** *convert image to dxf* est le processus de transformation d’une image — telle que PNG, JPEG ou BMP — en un dessin DXF qui préserve les formes géométriques, les calques et les entités de ligne, permettant ainsi une édition ou une analyse CAD en aval.
 
 ## Pourquoi utiliser Aspose.CAD pour Java pour exporter des images en dxf ?
 
-Vous pouvez exporter des images en dxf directement depuis Java sans installer de logiciel CAD natif. Aspose.CAD traite les fichiers en mémoire, prend en charge plus de 50 formats CAD et peut gérer des documents jusqu’à 500 Mo sans charger le fichier complet en mémoire. Cela rend la conversion par lots rapide, fiable et entièrement multiplateforme.
+Aspose.CAD vous permet d’exporter des images au format DXF directement depuis Java sans installer de logiciel CAD natif. Il traite les fichiers entièrement en mémoire, prend en charge plus de 50 formats CAD et peut gérer des documents jusqu’à 500 Mo, offrant une conversion par lots rapide et fiable sur n’importe quelle plateforme.
+
+Vous pouvez exporter des images en dxf directement depuis Java sans installer de logiciel CAD natif. Aspose.CAD traite les fichiers en mémoire, prend en charge plus de 50 formats CAD et peut gérer des documents jusqu’à 500 Mo sans charger le fichier complet en mémoire. Cela rend la conversion par lots rapide, fiable et totalement multiplateforme.
 
 ## Prérequis
 
 - Bonne compréhension de la programmation Java.  
-- Bibliothèque Aspose.CAD pour Java installée. Vous pouvez la télécharger depuis la [page de téléchargement d’Aspose.CAD pour Java](https://releases.aspose.com/cad/java/).  
-- Une licence valide ou une licence temporaire pour Aspose.CAD. Obtenez‑la sur la [page de licence temporaire](https://purchase.aspose.com/temporary-license/).  
+- Bibliothèque Aspose.CAD pour Java installée. Vous pouvez la télécharger depuis la [page de téléchargement Aspose.CAD pour Java](https://releases.aspose.com/cad/java/).  
+- Une licence valide ou une licence temporaire pour Aspose.CAD. Obtenez‑la depuis la [page de licence temporaire](https://purchase.aspose.com/temporary-license/).  
 - Quelques fichiers DXF d’exemple dans un dossier pour les tests.
 
 ## Importer les classes requises
@@ -115,7 +121,7 @@ import static java.lang.System.in;
 
 ### Étape 1 : définir une nouvelle police par document
 
-La première étape montre comment changer la police principale pour chaque style dans un fichier DXF. Cela est utile lorsque la police d’origine n’est pas disponible sur la machine cible.
+La première étape montre comment changer la police principale pour chaque style dans un fichier DXF. Ceci est utile lorsque la police d’origine n’est pas disponible sur la machine cible.
 
 ```java
 // The path to the resource directory.
@@ -150,7 +156,7 @@ cadImageEntity.save(file.getName() + "_lines.dxf");
 
 ### Étape 3 : manipuler les entités texte
 
-Modifier la valeur texte par défaut est une exigence courante lorsque vous souhaitez ajouter des libellés ou des notes de façon programmatique. L’extrait trouve la première entité TEXT et remplace son contenu.
+Modifier la valeur de texte par défaut est une exigence courante lorsque vous souhaitez ajouter des libellés ou des notes par programme. L’extrait trouve la première entité TEXT et remplace son contenu.
 
 ```java
 CadImage cadImageText = (CadImage)Image.load(file.getName());
@@ -163,13 +169,13 @@ for (CadBaseEntity entity : cadImageText.getEntities()) {
 cadImageText.save(file.getName() + "_text.dxf");
 ```
 
-> **Astuce :** Encapsulez les trois étapes dans des méthodes séparées si vous prévoyez de les réutiliser dans plusieurs projets. Cela garde la boucle principale propre et améliore la lisibilité.
+> **Conseil pro :** Encapsulez les trois étapes dans des méthodes séparées si vous prévoyez de les réutiliser dans plusieurs projets. Cela maintient la boucle principale propre et améliore la lisibilité.
 
 ## Cas d’utilisation courants
 
 - **Standardisation automatisée des dessins** – appliquer une police d’entreprise à tous les fichiers DXF.  
-- **Pré‑traitement des données CAD** – masquer les tracés de lignes inutiles avant d’envoyer les dessins aux systèmes en aval.  
-- **Étiquetage dynamique** – insérer programmétiquement des numéros de pièce ou des notes de révision dans les dessins existants.
+- **Pré‑traitement des données CAD** – masquer les tracés de ligne inutiles avant d’envoyer les dessins aux systèmes en aval.  
+- **Étiquetage dynamique** – insérer par programme des numéros de pièce ou des notes de révision dans les dessins existants.
 
 ## Problèmes courants et solutions
 
@@ -178,37 +184,37 @@ cadImageText.save(file.getName() + "_text.dxf");
 
 | Problème | Raison | Solution |
 |----------|--------|----------|
-| **`GetFileExtension` non trouvé** | La méthode d’aide est absente de l’extrait. | Ajoutez une petite utilité : `private static String GetFileExtension(File f){ String name = f.getName(); int i = name.lastIndexOf('.'); return (i > 0) ? name.substring(i).toLowerCase() : ""; }` |
+| **`GetFileExtension` non trouvé** | La méthode d’aide est absente de l’extrait. | Ajouter une utilité simple : `private static String GetFileExtension(File f){ String name = f.getName(); int i = name.lastIndexOf('.'); return (i > 0) ? name.substring(i).toLowerCase() : ""; }` |
 | **`file.getName()` ne renvoie que le nom, pas le chemin complet** | `Image.load` attend un chemin complet. | Utilisez `file.getAbsolutePath()` lors de l’appel à `Image.load`. |
-| **Police non appliquée** | Le nom de la police peut ne pas exister sur le système. | Assurez‑vous que la police est installée ou intégrez un fichier de police TrueType à l’aide de `CadStyleTableObject.setPrimaryFontFilePath`. |
-| **Le fichier enregistré apparaît vide** | L’indicateur de visibilité est mal défini pour d’autres types d’entités. | Vérifiez que seules les entités LINE sont ciblées ; d’autres entités (par ex., POLYLINE) peuvent nécessiter un traitement similaire. |
+| **Police non appliquée** | Le nom de la police peut ne pas exister sur le système. | Assurez‑vous que la police est installée ou intégrez un fichier de police TrueType en utilisant `CadStyleTableObject.setPrimaryFontFilePath`. |
+| **Le fichier enregistré apparaît vide** | Le drapeau de visibilité est mal défini pour d’autres types d’entités. | Vérifiez que seules les entités LINE sont ciblées ; d’autres entités (par ex., POLYLINE) peuvent nécessiter un traitement similaire. |
 
-## Questions fréquemment posées
+## Questions fréquentes
 
-**Q1 : puis‑je utiliser Aspose.CAD pour Java sans licence ?**  
-A1 : Oui, vous pouvez exécuter la bibliothèque avec une licence temporaire disponible sur la [page de licence temporaire](https://purchase.aspose.com/temporary-license/). L’utilisation en production nécessite une licence permanente.
+**Q : Puis‑je utiliser Aspose.CAD pour Java sans licence ?**  
+R : Oui, vous pouvez exécuter la bibliothèque avec une licence temporaire disponible sur la [page de licence temporaire](https://purchase.aspose.com/temporary-license/). L’utilisation en production nécessite une licence permanente.
 
-**Q2 : où puis‑je trouver la documentation d’Aspose.CAD ?**  
-A2 : La référence complète de l’API est publiée sur la [référence API Java d’Aspose.CAD](https://reference.aspose.com/cad/java/).
+**Q : Où puis‑je trouver la documentation d’Aspose.CAD ?**  
+R : La référence complète de l’API est publiée sur la [référence API Java d’Aspose.CAD](https://reference.aspose.com/cad/java/).
 
-**Q3 : comment obtenir du support pour Aspose.CAD ?**  
-A3 : Posez vos questions sur le forum officiel de support à l’adresse [forum de support Aspose.CAD](https://forum.aspose.com/c/cad/19).
+**Q : Comment obtenir du support pour Aspose.CAD ?**  
+R : Posez vos questions sur le forum officiel de support à l’adresse [forum de support Aspose.CAD](https://forum.aspose.com/c/cad/19).
 
-**Q4 : où puis‑je télécharger Aspose.CAD pour Java ?**  
-A4 : Téléchargez le JAR le plus récent depuis la [page des versions Java d’Aspose.CAD](https://releases.aspose.com/cad/java/).
+**Q : Où puis‑je télécharger Aspose.CAD pour Java ?**  
+R : Téléchargez le dernier JAR depuis la [page des versions Java d’Aspose.CAD](https://releases.aspose.com/cad/java/).
 
-**Q5 : une version d’essai gratuite est‑elle disponible ?**  
-A5 : Oui, un essai gratuit est disponible depuis la page principale de téléchargements à l’adresse [page principale de téléchargements Aspose](https://releases.aspose.com/).
+**Q : Une version d’essai gratuite est‑elle disponible ?**  
+R : Oui, une version d’essai gratuite est disponible sur la page principale de téléchargements à l’adresse [page principale des téléchargements Aspose](https://releases.aspose.com/).
 
 ## Conclusion
 
-Vous disposez maintenant d’une base solide pour convertir une image en dxf et exporter des images en dxf avec Aspose.CAD pour Java. En suivant le guide étape par étape, en gérant les pièges courants et en exploitant les méthodes utilitaires présentées, vous pouvez intégrer la manipulation de DXF dans n’importe quel flux de travail basé sur Java. Explorez les capacités supplémentaires d’Aspose.CAD telles que la gestion des calques, le clonage d’entités ou l’exportation vers d’autres formats CAD pour étendre davantage votre solution.
+Vous disposez maintenant d’une base solide pour convertir une image en dxf et exporter des images en dxf avec Aspose.CAD pour Java. En suivant le guide pas à pas, en gérant les pièges courants et en exploitant les méthodes utilitaires présentées, vous pouvez intégrer la manipulation de DXF dans n’importe quel flux de travail basé sur Java. Explorez les capacités supplémentaires d’Aspose.CAD telles que la gestion des calques, le clonage d’entités ou l’exportation vers d’autres formats CAD pour étendre davantage votre solution.
 
 ---
 
-**Last updated:** 2026-08-29  
-**Tested with:** Aspose.CAD for Java (latest version)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-24  
+**Testé avec :** Aspose.CAD pour Java (dernière version)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
